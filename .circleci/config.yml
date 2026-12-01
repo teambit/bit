@@ -1082,7 +1082,9 @@ jobs:
 
   # runs the full e2e suite with bitx (npm: @cocycles/bitx) as the binary under test. bitx is a
   # prebuilt native binary, so nothing is built for it; setup_harmony is still needed for the
-  # test harness itself (mocha, the e2e helper). on demand only, see the e2e_bitx workflow.
+  # test harness itself (mocha, the e2e helper). e2e_test_cmd attaches the workspace and sets the
+  # global config (bitx shares bit's), and bitx installs Bit's runtime on its first use.
+  # on demand only, see the e2e_bitx workflow.
   e2e_test_bitx:
     <<: *defaults
     environment:
@@ -1090,45 +1092,12 @@ jobs:
       BIT_FEATURES: cloud-importer-v2
     parallelism: 40
     steps:
-      - attach_workspace:
-          at: ./
-      - bit_global_for_npm
       - run:
           name: install bitx
           command: |
             npm config set prefix '/home/circleci/.npm-global'
             npm install --global @cocycles/bitx@<< pipeline.parameters.bitx_version >>
-            bitx --version | tee bitx-version.txt
-      # bitx shares bit's global config, so this is the same config bit gets
-      - bit_config:
-          bin_name: "bitx"
-      # Bit's runtime (~1 GB, installed into ~/.bitx on first use) is cached per bitx version and
-      # warmed once per node, so the tests don't all race to download it.
-      - restore_cache:
-          key: v1-bitx-runtime-{{ checksum "bitx-version.txt" }}
-      - run:
-          name: warm Bit's runtime and the core templates
-          command: |
-            W=/home/circleci/bitx-warm
-            warm() {
-              rm -rf "$W" && mkdir -p "$W" && cd "$W" &&
-              bitx init --bitmap --default-scope warm.up &&
-              bitx create react ui/button --env teambit.react/react &&
-              bitx create module lib/util &&
-              bitx install
-            }
-            for try in 1 2 3; do
-              if warm; then break; fi
-              if [ "$try" = 3 ]; then exit 1; fi
-              echo "warming Bit's runtime failed (try $try of 3) - trying again"; sleep $((try * 20))
-            done
-            bitx build --skip-tests || true # warms the preview's runtime; a build failure here isn't the suite's
-            rm -rf "$W"
-            ls ~/.bitx/runtime
-      - save_cache:
-          key: v1-bitx-runtime-{{ checksum "bitx-version.txt" }}
-          paths:
-            - /home/circleci/.bitx/runtime
+            /home/circleci/.npm-global/bin/bitx --version
       - e2e_test_cmd:
          bit_bin: "--bit_bin=bitx"
          exclude_dirs: ""
