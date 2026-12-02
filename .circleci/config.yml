@@ -1098,30 +1098,6 @@ jobs:
             npm config set prefix '/home/circleci/.npm-global'
             npm install --global @cocycles/bitx@<< pipeline.parameters.bitx_version >>
             /home/circleci/.npm-global/bin/bitx --version
-      # temporary, until a bitx release accepts `init --no-package-json` (Cocycles/bitx#5): bitx on
-      # PATH becomes a wrapper that drops the flag and removes the package.json init wrote, the same
-      # way bitx's own ports of these tests translate it. (printf, not a heredoc: `<<` is CircleCI's
-      # parameter syntax.)
-      - run:
-          name: wrap bitx for init --no-package-json
-          command: |
-            BIN=/home/circleci/.npm-global/bin
-            REAL=$(readlink -f "$BIN/bitx")
-            rm "$BIN/bitx"
-            printf '%s\n' \
-              '#!/bin/bash' \
-              "REAL=$REAL" \
-              'if [ "$1" = init ] && [[ " $* " == *" --no-package-json "* ]]; then' \
-              '  args=(); for a in "$@"; do [ "$a" != --no-package-json ] && args+=("$a"); done' \
-              '  had=0; [ -e package.json ] && had=1' \
-              '  "$REAL" "${args[@]}"; rc=$?' \
-              '  [ $rc = 0 ] && [ $had = 0 ] && rm -f package.json' \
-              '  exit $rc' \
-              'fi' \
-              'exec "$REAL" "$@"' > "$BIN/bitx"
-            chmod +x "$BIN/bitx"
-            cat "$BIN/bitx"
-            cd "$(mktemp -d)" && "$BIN/bitx" init --no-package-json && ls -a && [ ! -e package.json ]
       - e2e_test_cmd:
          bit_bin: "--bit_bin=bitx"
          exclude_dirs: ""
