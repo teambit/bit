@@ -470,7 +470,7 @@ describe('run bit init', function () {
         expect(output).to.have.string('Interactive setup for existing Git repository');
 
         // Complete the initialization manually with skip-interactive to verify workspace creation
-        const finalOutput = helper.command.init('--skip-interactive');
+        const finalOutput = helper.command.init();
         expect(finalOutput).to.have.string('initialized a bit workspace');
         expect(workspaceJsonc).to.be.a.file();
       });

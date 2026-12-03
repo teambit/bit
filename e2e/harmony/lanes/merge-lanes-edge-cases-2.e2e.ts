@@ -434,7 +434,7 @@ describe('merge lanes - edge cases and special scenarios (part 2)', function () 
       helper.command.switchLocalLane('main', '-x');
       helper.command.tagAllWithoutBuild('--unmodified'); // This creates divergent history
 
-      mergeOutput = helper.command.mergeLane('dev', '--build --loose --no-squash');
+      mergeOutput = helper.command.mergeLane('dev', '--loose --no-squash');
     });
     it('should succeed despite test failures', () => {
       expect(mergeOutput).to.have.string('Total Snapped: 1');

@@ -172,7 +172,7 @@ describe('add command on Harmony', function () {
       const packageName = helper.general.getPackageNameByCompName('ws-root', false);
       helper.fs.outputFile(path.join('node_modules', packageName, 'index.js'), '');
       helper.fs.outputFile('package.json', JSON.stringify({ dependencies: { [packageName]: '1.0.0' } }));
-      helper.command.removeComponent('ws-root --silent');
+      helper.command.removeComponent('ws-root');
     });
     it('should not drop a package.json dependency that shares its derived package name', () => {
       // the root was never a package, so its removal has nothing to clean from the manifest

@@ -269,7 +269,7 @@ describe('tag components on Harmony', function () {
     });
     it('should not throw with --build --loose when only test failures occur and set buildStatus to succeed', () => {
       helper.scopeHelper.getClonedWorkspace(beforeTagScope);
-      helper.command.tagAllComponents('--build --loose');
+      helper.command.tagAllComponents('--loose');
       const comp = helper.command.catComponent('bar@latest');
       expect(comp.buildStatus).to.equal('succeed');
     });
