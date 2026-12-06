@@ -269,7 +269,7 @@ export type IsolateComponentsOptions = CreateGraphOptions & {
   context?: IsolationContext;
 
   /**
-   * Root dir of capsulse cache (used mostly to copy lock file if used with cache lock file only option)
+   * Root dir of capsule cache (used mostly to copy lock file if used with cache lock file only option)
    */
   cacheCapsulesDir?: string;
 
@@ -1225,7 +1225,7 @@ export class IsolatorMain {
       nodeLinker: opts.nodeLinker,
     });
     // When using isolator we don't want to use the policy defined in the workspace directly,
-    // we only want to instal deps from components and the peer from the workspace
+    // we only want to install deps from components and the peer from the workspace
 
     const peerOnlyPolicy = this.getWorkspacePeersOnlyPolicy();
     const installOptions: InstallOptions = {
