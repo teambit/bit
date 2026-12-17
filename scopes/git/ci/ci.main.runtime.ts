@@ -29,12 +29,13 @@ import { CiSyncCmd } from './commands/sync.cmd';
 import { git } from './git';
 import { ComponentIdList } from '@teambit/component-id';
 import type { ComponentID } from '@teambit/component-id';
-import { compact, isEqual } from 'lodash';
+import { compact } from 'lodash';
 import type { Version, LaneComponent, Lane } from '@teambit/objects';
 import { Ref } from '@teambit/objects';
 import type { LaneId } from '@teambit/lane-id';
 import type { ConsumerComponent } from '@teambit/legacy.consumer-component';
 import { LaneCleanup } from './lane-cleanup';
+import { getLaneConfigChanges } from './lane-config-changes';
 import { LaneNotFound } from '@teambit/legacy.scope-api';
 import { generateRandomStr } from '@teambit/toolbox.string.random';
 import { pMapPool } from '@teambit/toolbox.promise.map-pool';
@@ -1866,27 +1867,16 @@ export class CiMain {
           return;
         }
 
-        const laneConfig = laneVersion.extensions.toConfigObject();
-        if (!laneConfig || Object.keys(laneConfig).length === 0) return;
-
-        // Get main Version for comparison
-        let mainConfig: Record<string, any> = {};
         const modelComp = await scope.getModelComponentIfExist(laneComp.id.changeVersion(undefined));
         const mainHead = modelComp?.getHead();
-        if (mainHead) {
-          const mainVersion = (await repo.load(mainHead)) as Version;
-          mainConfig = mainVersion?.extensions.toConfigObject() ?? {};
-        }
+        const mainVersion = mainHead ? ((await repo.load(mainHead)) as Version | undefined) : undefined;
 
-        for (const [aspectId, config] of Object.entries(laneConfig)) {
-          if (!isEqual(config, mainConfig[aspectId])) {
-            const updated = this.workspace.bitMap.addComponentConfig(
-              laneComp.id,
-              aspectId,
-              config as Record<string, any>
-            );
-            if (updated) hasChanges = true;
-          }
+        const changes = getLaneConfigChanges(laneVersion.extensions, mainVersion?.extensions, (id) =>
+          this.workspace.hasId(id, { ignoreVersion: true })
+        );
+        for (const [aspectId, config] of Object.entries(changes)) {
+          const updated = this.workspace.bitMap.addComponentConfig(laneComp.id, aspectId, config);
+          if (updated) hasChanges = true;
         }
       })
     );
