@@ -2,6 +2,7 @@ import { isEqual } from 'lodash';
 import type { ComponentID } from '@teambit/component-id';
 import { EnvsAspect } from '@teambit/envs';
 import type { ExtensionDataList } from '@teambit/legacy.extension-data';
+import { REMOVE_EXTENSION_SPECIAL_SIGN } from '@teambit/legacy.extension-data';
 
 /**
  * the aspects config a component has on the lane and that main doesn't have (or has differently), keyed by aspect-id.
@@ -32,4 +33,19 @@ export function getLaneConfigChanges(
   delete changes[envEntry.stringId];
   changes[envKey] = laneConfig[envEntry.stringId] ?? {};
   return changes;
+}
+
+/**
+ * the env entries in the .bitmap config of a component that the env of the lane replaces: the env configured in the
+ * .bitmap, the env of main, and another version of the lane env. if they stay, the component gets two envs.
+ */
+export function getReplacedEnvKeys(
+  bitmapConfig: Record<string, any> | undefined,
+  mainExtensions: ExtensionDataList | undefined,
+  laneEnv: string
+): string[] {
+  const envs = [bitmapConfig?.[EnvsAspect.id]?.env, mainExtensions?.toConfigObject()[EnvsAspect.id]?.env, laneEnv];
+  return Object.keys(bitmapConfig ?? {}).filter(
+    (aspectId) => envs.includes(aspectId.split('@')[0]) && bitmapConfig?.[aspectId] !== REMOVE_EXTENSION_SPECIAL_SIGN
+  );
 }

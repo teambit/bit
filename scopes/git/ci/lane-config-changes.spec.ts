@@ -1,6 +1,6 @@
 import { expect } from 'chai';
 import { ExtensionDataList } from '@teambit/legacy.extension-data';
-import { getLaneConfigChanges } from './lane-config-changes';
+import { getLaneConfigChanges, getReplacedEnvKeys } from './lane-config-changes';
 
 const ENVS = 'teambit.envs/envs';
 const notInWorkspace = () => false;
@@ -51,5 +51,34 @@ describe('getLaneConfigChanges', () => {
   });
   it('should return nothing when the lane and main have the same config', () => {
     expect(getLaneConfigChanges(laneWithEnv(), laneWithEnv(), notInWorkspace)).to.deep.equal({});
+  });
+});
+
+describe('getReplacedEnvKeys', () => {
+  const laneEnv = 'my-org.envs/my-env';
+
+  it('should return the env configured in the .bitmap and keep the other aspects', () => {
+    const bitmapConfig = {
+      'my-org.envs/old-env@1.0.0': {},
+      [ENVS]: { env: 'my-org.envs/old-env' },
+      'my-org.aspects/other@1.0.0': {},
+    };
+    expect(getReplacedEnvKeys(bitmapConfig, undefined, laneEnv)).to.deep.equal(['my-org.envs/old-env@1.0.0']);
+  });
+  it('should return the env of main when the .bitmap has only the env aspect', () => {
+    const main = extensions({ 'my-org.envs/old-env@1.0.0': {}, [ENVS]: { env: 'my-org.envs/old-env' } });
+    expect(getReplacedEnvKeys({ 'my-org.envs/old-env@2.0.0': {} }, main, laneEnv)).to.deep.equal([
+      'my-org.envs/old-env@2.0.0',
+    ]);
+  });
+  it('should return another version of the lane env', () => {
+    expect(getReplacedEnvKeys({ [`${laneEnv}@0.0.1`]: {} }, undefined, laneEnv)).to.deep.equal([`${laneEnv}@0.0.1`]);
+  });
+  it('should keep an env that is marked as removed', () => {
+    const bitmapConfig = { 'my-org.envs/old-env@1.0.0': '-', [ENVS]: { env: 'my-org.envs/old-env' } };
+    expect(getReplacedEnvKeys(bitmapConfig, undefined, laneEnv)).to.deep.equal([]);
+  });
+  it('should return nothing when the component has no config in the .bitmap', () => {
+    expect(getReplacedEnvKeys(undefined, undefined, laneEnv)).to.deep.equal([]);
   });
 });
