@@ -169,8 +169,8 @@ importers:
         specifier: 1100.0.19
         version: 1100.0.19
       '@pnpm/napi':
-        specifier: 12.23.0
-        version: 12.23.0
+        specifier: 12.25.1
+        version: 12.25.1
       '@pnpm/network.ca-file':
         specifier: 3.0.3
         version: 3.0.3
@@ -17195,8 +17195,8 @@ importers:
   scopes/dependencies/dependency-resolver:
     dependencies:
       '@pnpm/napi':
-        specifier: 12.23.0
-        version: 12.23.0
+        specifier: 12.25.1
+        version: 12.25.1
       '@pnpm/network.ca-file':
         specifier: 3.0.3
         version: 3.0.3
@@ -17353,8 +17353,8 @@ importers:
         specifier: 1100.0.19
         version: 1100.0.19
       '@pnpm/napi':
-        specifier: 12.23.0
-        version: 12.23.0
+        specifier: 12.25.1
+        version: 12.25.1
       '@pnpm/plugin-trusted-deps':
         specifier: 0.2.2
         version: 0.2.2
@@ -21031,8 +21031,8 @@ importers:
   scopes/pkg/pkg:
     dependencies:
       '@pnpm/napi':
-        specifier: 12.23.0
-        version: 12.23.0
+        specifier: 12.25.1
+        version: 12.25.1
       '@teambit/bit-error':
         specifier: ~0.0.404
         version: 0.0.404
@@ -25754,7 +25754,7 @@ packages:
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0 || ^16.0.0
       graphql-ws: ^5.5.5
-      react: 19.1.0
+      react: 19.2.7
       subscriptions-transport-ws: ^0.9.19
     peerDependenciesMeta:
       graphql-ws:
@@ -26796,7 +26796,7 @@ packages:
   '@emotion/react@11.14.0':
     resolution: {integrity: sha512-O000MLDBDdk/EohJPFUqvnp4qnHeYkVP5B0xEG0D/L7cOKP9kefu2DXn8dj74cQfsEzUqh+sr1RzFqiL1o+PpA==}
     peerDependencies:
-      '@types/react': '*'
+      '@types/react': ^19.0.0
       react: 19.2.7
     peerDependenciesMeta:
       '@types/react':
@@ -27272,7 +27272,7 @@ packages:
   '@mdx-js/react@1.6.22':
     resolution: {integrity: sha512-TDoPum4SHdfPiGSAaRBw7ECyI8VaHpK8GJugbJIJuqyh6kzw9ZLJZW3HGL3NNrJGxcAixUvqROm+YuQOo5eXtg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@mdx-js/react@3.1.1':
     resolution: {integrity: sha512-f++rKLQgUVYDAtECQ6fn/is15GkEH9+nZPM3MS0RcxVqoTfawHvDlSCH7JbMhAM6uJ32v3eXLvLmLvjGu7PTQw==}
@@ -28041,85 +28041,85 @@ packages:
     resolution: {integrity: sha512-A3bRMTIZ5ptDPAE/KsDeY1J5UqqOiyo66+k/mUvaVjx++OJdMbp9If5kisEq9ljAV5r5TRpkxsJbSdrdJ5WtzQ==}
     engines: {node: '>=22.13'}
 
-  '@pnpm/napi.android-arm64@12.23.0':
-    resolution: {integrity: sha512-Bw9YTzy83nON+vxpizqFSuqMieOBxT8iq5azqAbhu2bOCOgPkG1Zq5UQu+wVmj0BAR+GcXc8+WjTszf7EqdYQA==}
+  '@pnpm/napi.android-arm64@12.25.1':
+    resolution: {integrity: sha512-W8HUM6SFeplufJOTKKwoZ19Xf1Ctr9fAtTpnQfKTSgHtlXKxeKe3mwtczf8bUhnDyOGp5zs88vyeplSlfHwcgg==}
     cpu: [arm64]
     os: [android]
 
-  '@pnpm/napi.android-x64@12.23.0':
-    resolution: {integrity: sha512-VyebaI0DtKcu2BHmQ3XKaP0bddqgCR+Mlcs1O4UURFfTZ1NWMUiF8tiOoFRiHKHeTP1puHpXBILJcG1557iPZw==}
+  '@pnpm/napi.android-x64@12.25.1':
+    resolution: {integrity: sha512-SAxv0fDCtzyJTDNpDev9enqw5koYsYpH85+Uu6BNhdo4QayyMk34fHJUt1707mhXTXgp5jZ/n4m7/8r+/rlk0w==}
     cpu: [x64]
     os: [android]
 
-  '@pnpm/napi.darwin-arm64@12.23.0':
-    resolution: {integrity: sha512-0yBxtjHGnV7StFXrB4YtG+F2HgHYzY5NbrP08VXBlg6GQ1rK7F+y0uv6ySzt/Y1BTgj50SHdeM6tzlLb5Xi9cA==}
+  '@pnpm/napi.darwin-arm64@12.25.1':
+    resolution: {integrity: sha512-eqHHyUJYnwTBeL7l3Ww51qJuihhBCER5PoOYrxP3f4hwvtDsaE1ud8KNzOczAqgZAqj8JDO2uUDTnj/f/x6l/g==}
     cpu: [arm64]
     os: [darwin]
 
-  '@pnpm/napi.darwin-x64@12.23.0':
-    resolution: {integrity: sha512-2lJHWsLKxVJ4XBa1f6Hp3pwgyZf7cvzh8XmODN+k/T60RSZtCusFBGCFbnej8PxW9PS8A7QmWsgx+zwyKj5ZLA==}
+  '@pnpm/napi.darwin-x64@12.25.1':
+    resolution: {integrity: sha512-cD58RxliDjubEONSDwQYZtE1WQghqQi7kA/jT+VQOXwyJtABy1M8UWu0C64R+scEFr6hmTFUlj/uCqD6hKu5cw==}
     cpu: [x64]
     os: [darwin]
 
-  '@pnpm/napi.freebsd-x64@12.23.0':
-    resolution: {integrity: sha512-b1gXWupmLdGgxGu5SuIZKHvmPn3CxtLu8DZkQFrR6ikOWh28SYZba1D+tDqnPhE+jaCQRBnZcQzeMWR2p/LnmA==}
+  '@pnpm/napi.freebsd-x64@12.25.1':
+    resolution: {integrity: sha512-TOW0UO1eRc0cOad+2rkCrD1DKbvo+rnAezULhD6B1HEQwlVZYGEuxU9HsfbUmyS557gNaTKivpSOl8/Rejocpg==}
     cpu: [x64]
     os: [freebsd]
 
-  '@pnpm/napi.linux-arm64-musl@12.23.0':
-    resolution: {integrity: sha512-dvqhHNknBVwSIhgOTXSgiksHZ/QPnaGhKHKnxS+1gNuPjJTQ9anbrP+QYD7uE2n9lbw4nrHN4MqAZbssdye/Gg==}
+  '@pnpm/napi.linux-arm64-musl@12.25.1':
+    resolution: {integrity: sha512-4x0090r67rOW82WvWq4TBiUyeuhM+jzLiXXlHk2OhbU+G7maw3/g/dI6xGpgt9yJczeOO63XYPq8gWdqZkN/tg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/napi.linux-arm64@12.23.0':
-    resolution: {integrity: sha512-JIm7HGyg2UXyCkN6qyCejpR0Voc3QhfUETj30DQYHHq/xof8W19PN3PgJobvbxxXKIuTpuOYUhO9arX3sLgMMw==}
+  '@pnpm/napi.linux-arm64@12.25.1':
+    resolution: {integrity: sha512-DsUMHilaNDsWGjmvs3ad9mUamLBCu3mitKyyrNBiRQScTZPBfQYTNPYLDQ3OPDquHMLA73ke2KdWFm3WdASFiA==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/napi.linux-ppc64@12.23.0':
-    resolution: {integrity: sha512-r8ZyDYeUjjJEYRft7ryhJd0qkKJKBPWrboTezMMIiKXmMdeG5rBF1IWtL1YSKBvpR4tep6CCpIg5O6dEBbrp5w==}
+  '@pnpm/napi.linux-ppc64@12.25.1':
+    resolution: {integrity: sha512-gKPTqKzeGAToOOPsycsIMJ8EyPhBCoiH3QBXf1O+PEsHaW6/l/jgYDJX0VJXjEVoUwIpmUlNBFO9Y4Mduc/Vwg==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/napi.linux-riscv64@12.23.0':
-    resolution: {integrity: sha512-ihai+Y12Mfjq7+WwrWnzmmEOarWTm/KYERK4TrzMtD6aIxEKzo8wM7D8W8XkHJg0q+TREL3OnxRJT17TEbZJsQ==}
+  '@pnpm/napi.linux-riscv64@12.25.1':
+    resolution: {integrity: sha512-ghixV4UtmuDFyPzXKl95YxpoIa/oLwGsZD8j/vgP1QWCsNLpilrqxtGH6glUmoK6O/1DBF/qUIwPfxFAZ0sqDg==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/napi.linux-s390x@12.23.0':
-    resolution: {integrity: sha512-F3V8Jpw1hrrqv2tainzVBc0Iquq+Nud335uGxJtvBfmq47yGgwxmRjvhGLCv/vG6Okcf4clT2CxZh0yjie19xA==}
+  '@pnpm/napi.linux-s390x@12.25.1':
+    resolution: {integrity: sha512-ZUrzks/UC6Oz/7HX50sZsVPh+dbWTgL8fOfNYbeDvrtW7yrrB2xdOh/yTYcpXR+54oWMU/dIqiMbVBQutmePQQ==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/napi.linux-x64-musl@12.23.0':
-    resolution: {integrity: sha512-r2Od6r4yHIW9bsookytzETtUUNNx9muQMj1xREZ8W32JL8OAJoI/Ma/DnJ8SUVdF1o7P47H3basXxeXpmtwZlg==}
+  '@pnpm/napi.linux-x64-musl@12.25.1':
+    resolution: {integrity: sha512-sKM7PjroFQXG4h5Q1o2/by8rgJHCbBXi9l20e8r7fRh7nkc5UKys1jJsBOiEbHBIB4s/r0QvE1diHLss7oBoHg==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@pnpm/napi.linux-x64@12.23.0':
-    resolution: {integrity: sha512-S+HqLpjPlSyn+md73+qMgzliwIx9r4GkptvW9bvwZrsFt749AS+GoSZMJ1Ha2dg3m5uuPoLjx6nGMocQ538qSQ==}
+  '@pnpm/napi.linux-x64@12.25.1':
+    resolution: {integrity: sha512-uz4WkkaVJOD5wVmrL+hZ83dc1vPiBpH6cua4y8WTbitiputI6YjEzcibaWs4ZEX6Jy4EWgT2+iMPIUaE+WYifQ==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@pnpm/napi.win32-arm64@12.23.0':
-    resolution: {integrity: sha512-ymFJkuz+cKitSvP/To+fzcI8pgJSR8AQAhI+9yHZ2UEovzpLwMf2f22EspPwSTttM30T75G1wSB61fRdRKmRDQ==}
+  '@pnpm/napi.win32-arm64@12.25.1':
+    resolution: {integrity: sha512-BxjZ9hydZxTbLHCkTqO04J7FX6EOTzFnURsg7P0elwkDnhNp8/TUiDtaFLySUwT/RBeL+ckpiDO4bDimStq+Pw==}
     cpu: [arm64]
     os: [win32]
 
-  '@pnpm/napi.win32-x64@12.23.0':
-    resolution: {integrity: sha512-CJtz1TwTWBOcp+4UFeHl7sWAORghdJRc30+oaGoToj/Pfet4f0vCxh4j5bJhCprmcBH3VM1yKE5NWII+b61vrw==}
+  '@pnpm/napi.win32-x64@12.25.1':
+    resolution: {integrity: sha512-lEeNEml7l70aQ1XBhSrdB+ID7WO6KWW+9ae1yucmHOBp+Eonu3iwMwyLLrrF8aYtIJawObncce8MjnVTbkbOpQ==}
     cpu: [x64]
     os: [win32]
 
-  '@pnpm/napi@12.23.0':
-    resolution: {integrity: sha512-YH1tsMMflW1GraRkZ37k0GMmEd5QDUdUshc/oxEkPzODpErIiw6zIsxX/k0ga1zNrwFLYjfKM9Pr6Ic6yqaWXQ==}
+  '@pnpm/napi@12.25.1':
+    resolution: {integrity: sha512-JCT/GzNPlty9b/yCs0xvmgI6zd8iahT+/0p9LPUo7+kO0OxUEVWLwQNGQ+zza3DGd8BmTqhqiYjU6N514FWs+g==}
     engines: {node: '>=18.*'}
 
   '@pnpm/network.agent@0.1.0':
@@ -28865,7 +28865,7 @@ packages:
     resolution: {integrity: sha1-v6T2aEqGAqJ+6pxyfVToHSCgdwo=}
     peerDependencies:
       graphql: 14.7.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/any-fs@0.0.5':
     resolution: {integrity: sha512-12QEoFIDEnjbAtnINSb84zQ+LiJYYGAE2cUyYqteAtNKp+MtIYAPvoztBkIfikS05yEZqLA/Myyr84cl4g2UYg==}
@@ -28875,8 +28875,8 @@ packages:
     resolution: {integrity: sha512-fOsq7lxr73jcEf6wqpR4BgbUsGL9MeQ4WzZ9ZXszTViBXSRwCDNZGTrlddvKgcUUb/kq64EqbdGUiG3L+RU0iA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.explorer.api-reference-explorer@0.0.41':
     resolution: {integrity: sha512-BMEvwHIJLUjDA8ohnUdepiaKoNKACstTyGyOEOCkapgkMX7aCSeoTq3oN3PquNSYMkgBo4aF0RcwWLKBM0mCyA==}
@@ -28890,8 +28890,8 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@teambit/base-react.navigation.link': 2.0.33
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.hooks.use-api-ref-url@0.0.27':
     resolution: {integrity: sha512-2DAjyvmoukKM1yy85UK+L9whRy4q/Cvn6PyvBoEaMJayO4R7LQ51YDHIydH9tbupgTBDXXfKVCKjXFwh8rtFDA==}
@@ -28911,8 +28911,8 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.hooks.use-api@0.0.59':
     resolution: {integrity: sha512-m6mfbSeSyCxtsIgX1HKVe1DwFkKV8IwQTB/vPmuJrJWeKa9+pNhNO1CKDk9lXVhbCgVOJSnIvh6SXx5U886FbA==}
@@ -28926,8 +28926,8 @@ packages:
     resolution: {integrity: sha512-RDooTXXlfDWxtp90HU81AG6zLGqgyFG63nX22lTuYFuKWED4w8uA61k2LrDp4k4pOZImXqLZpc8kBlBhWzxzfw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.models.api-node-renderer@0.0.55':
     resolution: {integrity: sha512-1MgBR5r6MEoZM8h0WvcMOQI/V6nhdwoWVyqUqbU1PnCodE6w0MmsebFjDjMY6JP4KBCroV2OVqm6/I4zXgZjDw==}
@@ -29134,15 +29134,15 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@teambit/base-react.navigation.link': 2.0.33
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.sections.api-reference-section@0.0.16':
     resolution: {integrity: sha512-Aybuw75wf2CGCrWhbCkWqnF6O076tVAE632rgT5+Kjw35JXpmWZeJzAfEl8IDT2AG8AL6KVFynDggi8/7/eywQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/api-reference.utils.copy-schema-node@0.0.48':
     resolution: {integrity: sha512-pFZ6/jC1cZrfT1CtAuprhLKmkdfXQyOgVZhYO1rkivUoPS7AQWX/Yb1jOJHCpE05Eisx8rANX8nQz+jBR1/U3Q==}
@@ -29202,133 +29202,133 @@ packages:
     resolution: {integrity: sha1-4FEr2x5CMzpKs8Ys7ncg1M1xyTY=}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.content.image@1.97.1':
     resolution: {integrity: sha512-gp64y0SCefHZ5QkLdIuDnJrWS5z5WO7vcMtQ1gq4+0pzmB0uJDpDp2s2eWJM/CR+kWnZQ/E25gonLk2B2ed/DA==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.forms.form@0.0.14':
     resolution: {integrity: sha512-KSP2GaTP+MnKzYuXWyPgW0Dptza1OdWlZ9xLPDDn/c4TIsbiqcfcXC9Pcogtf0K/UM/dNcF5Cuynra8tA/gSLw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/base-react.hooks.use-1d-nav@1.0.0':
     resolution: {integrity: sha1-8CXqMfKPcSY3md7/e96pRRCexzM=}
     deprecated: No longer maintained
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.hooks.use-queued-execution@0.0.3':
     resolution: {integrity: sha1-xeZQchaS1QCoGLT0bRc9m4LShns=}
     deprecated: No longer maintained
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.layout.row@0.0.3':
     resolution: {integrity: sha1-j5xgg0boQWvFjzXtRgMOxa5gkaU=}
     peerDependencies:
       '@testing-library/react': 12.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.navigation.link@1.23.0':
     resolution: {integrity: sha1-dkmFy935I+/7kialZCzjASBEjs0=}
     peerDependencies:
       '@testing-library/react': 12.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.navigation.link@2.0.33':
     resolution: {integrity: sha512-MBrr3hFQdxtUiOxwXIzVOAMzzmh3LiFR0QPQVdJio02n/FLmK5AVcHIX3TAr7flGKp0/PI5yc6Uf4suVe6dUVA==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.navigation.router-context@1.23.0':
     resolution: {integrity: sha1-wstk3EwVqDvsrgZ1MWrlQuaE2bU=}
     deprecated: No longer maintained, use teambit.base-react/navigation/link
     peerDependencies:
       '@testing-library/react': 12.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.navigation.use-location@1.23.0':
     resolution: {integrity: sha1-RnAncyEZdkh94hrIVvUl/aOkzco=}
     deprecated: No longer maintained, use teambit.base-react/navigation/link
     peerDependencies:
       '@testing-library/react': 12.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.theme.theme-provider@1.95.3':
     resolution: {integrity: sha1-CBX15Vnm/ZI8JgjJKI170gnN0r8=}
     deprecated: No longer maintained, use teambit.base-react/themes/theme-provider
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-react.themes.theme-switcher@1.1.2':
     resolution: {integrity: sha512-nq9u+fkhvwQkbu/6rt0MVIHnOnauNnvLWHBbe5w3Ah/+6alPIjao4bt2W07FV9rpeFTsUwtKOOACe0PvZ/Tkug==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.constants.storage@1.0.0':
     resolution: {integrity: sha512-4fOXti4IhPVuW3fyq8NfYtlqT4mcBUt3587/3kBx2DAcAZE0FOrICpHyCOiUgr7q/0pKy7TZJQxxsL0PfzOwbA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.css-components.elevation@1.0.0':
     resolution: {integrity: sha512-6hC8vHh0PmHU8fOUM81NXLML7rx9SYpzKkEMz1eS5sIrY/cFIdhLKupo01sARPVwcWTQ0VkVYI1fOO3Q4vi3yg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.css-components.elevation@1.0.1':
     resolution: {integrity: sha1-1s1wcfF6LWUdqQJ4VqwO5uqJ3Go=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.css-components.roundness@1.0.0':
     resolution: {integrity: sha512-92TAw5Cs4wg2h+Ad9/XmY2p5yRlV8a4dIPL776A1OXw/JXR6NIePUl61VtCrW9v0EJanSJywBtka3AWG+PKOmg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.elements.dots-loader@1.0.3':
     resolution: {integrity: sha1-VJCw39xmwHq3wpyTQP8yqmHOqLo=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.elements.icon@1.0.0':
     resolution: {integrity: sha512-qaoHLbt6wNXzgST7N3oE+1hI/PttCzrSLQ9B7d/7yKKxUbHbhjoMX0+wViJxlQq3PYnb8LOHDzwvylfZoeBgKQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.elements.image@1.0.0':
     resolution: {integrity: sha512-33kB66RvIaSRipV7mwL/IMwwOEThFRF4myHPFBSaF8rXmmJLKInm6bN1dWZ77gKcRlOtwJWq/UJMStC/EWtksA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.collapsable-tree-node@0.0.10':
     resolution: {integrity: sha512-vZxGHBu3JnUe7KepnTQSbhuXErcriTakAKNIihhq7DPxnGgrc4NtuxBiBpQNBEIMiXpXHd6Zh/+EV6eJl6oVDg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.collapsable-tree-node@0.0.12':
     resolution: {integrity: sha512-pTijc5nJopmB9VyvTCtjz/bF0SbSitmzUJJRAUxKDFF07PyxGb0jUxnZQ+QshF3mfM46mxuSUKPqyfsJqICyew==}
@@ -29340,153 +29340,153 @@ packages:
   '@teambit/base-ui.graph.tree.collapsable-tree-node@0.0.4':
     resolution: {integrity: sha1-iP5CdCfB0WV4Z7WRxrnNxzA7HMs=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.indent@1.0.0':
     resolution: {integrity: sha512-I1b8AryymAz574SX8FoVAwfCwPU6r0PMkJ6MvonSazXjYvG2ZBQmIlFb4/3O1d9p/aHiD82IF+D3nce6NJwdHQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.inflate-paths@1.0.0':
     resolution: {integrity: sha512-GAsT6a06E6Loj0n3UlHpoynSLTD56IAGX3dspM4fq0H5JaOzEb88EGemhN2Ksk9C9MgzqpLzRNBttenJ6TnAyQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.inflate-paths@1.0.1':
     resolution: {integrity: sha512-9tLR6kZXcFNCFqSKgSTenqbPNRdz9/pbVWPfseKQp38dzI5Fr1lptowvkyLyu6WLldvKzlYuvTUItqwjkC+rRQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.recursive-tree@1.0.0':
     resolution: {integrity: sha512-jPsjiwd51/yqQ/gj4nSHn2uX0bILV/5UdC0F5/WEpMb9IVNJaTmUAwZA9wAFIjydvH+fkWCT1c2Ua2/7xkvrdw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.recursive-tree@1.0.1':
     resolution: {integrity: sha512-mXaEy4qYLUKWgUDoS50vO7rI6mOjn5nqcCXtJmLSMWq2XM6FndiEo5VuQ+zozfPkDAKQvag+sDurn6pV26SsHA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.recursive-tree@1.0.5':
     resolution: {integrity: sha512-wuK6WcnGVE7OVRpMzlRxDz8H7J1f4jN4v8oA4Vf9VS9NiP1Zdso2MX6p0N6twbXrjh4H6daOL7VOxuj6grObHg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.root-node@1.0.5':
     resolution: {integrity: sha512-f0SgE9lJwYLHtD8hF03zkGkLQMbQF6ZnhUUu+JxttezsDfwR6FGy4OhHixxAOeQxZudmz4yS7TounF1l3ie8cQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.tree-context@1.0.0':
     resolution: {integrity: sha512-2Z2eVFVYTl0xpAYMUDuWnz2eI6xlocmNqHAFGhcJKA7gQ0Wd8q7URISZ3gYS8dgj8p2v4B/MnVKHoFLtLQSeKQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.graph.tree.tree-context@1.0.5':
     resolution: {integrity: sha512-JPzChe3xef2dcvFoCi2HpKJGWGzn7mLhxLM7ww7kfkK4VzQ+upx+z9aKsZnH1NpBZeNM9yTc87SCN7R0ggdAXg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.hook.use-click-outside@1.0.0':
     resolution: {integrity: sha512-We1J6M2/jBAAIN7/zilrIJKeGILSpkR7/FSSidsiacfm/SqIn+BMuse1GXvd4ThOhvAgFUUbj0fZ4NDyQhu3BQ==}
     deprecated: No longer maintained, use teambit.base-react/hooks/use-click-outside
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.hook.use-click-outside@1.0.1':
     resolution: {integrity: sha1-MWkSceL3FJ7qLtW2mGtE9h7+a6Y=}
     deprecated: No longer maintained, use teambit.base-react/hooks/use-click-outside
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.button@1.0.5':
     resolution: {integrity: sha1-s1c+U4PsHHseDY8rDXs7t3sZZzU=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.button@1.0.6':
     resolution: {integrity: sha512-zYMlfOqvXw1+UY3VEdxRBmmnqsZhSKX1YZbuAMP9EZaaBbI1M42BKnIH1vz7s0bm1a3rKAkivMi5XTKARpO4gg==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/base-ui.input.checkbox.hidden@1.0.2':
     resolution: {integrity: sha1-O8Yps5mBrOsEIvF8nvTyKoBjXxM=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.checkbox.indicator@1.0.0':
     resolution: {integrity: sha512-yYnwY1ax6nF+HopiSmZe/4tPigdUb5CI2JstC67L+30fitfhtWDL1bO+A3OTJU62yV4XMGtALQbkulMDqazJwg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.checkbox.label@1.0.2':
     resolution: {integrity: sha1-1DriGxnU40B6XI0f0MQRPf6bZuw=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.checkbox.label@1.0.4':
     resolution: {integrity: sha1-vsRm754LxTgZJ6GSsWpuF6YSlIg=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.input.error@1.0.3':
     resolution: {integrity: sha1-u786FrWekFm9ZXJNbAtguAA+wE0=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.layout.breakpoints@1.0.0':
     resolution: {integrity: sha512-F7+aHFncCH4iHtClKX9i7Yj6+SBQjQTQkrzxX9Jq4/r4QGEIVVbJ6Tjwa+abI2ef8Ww0fpPpLCP+ithPJWHQtA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.layout.grid-component@1.0.2':
     resolution: {integrity: sha512-/G/WOO98NHdLuEBAlctrgIWQuBMi96zLSyd55waivNFHm1RKgTzfLup/gdsnGbqhG1mYTfqboPUQI7OF1XmUQg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.layout.page-frame@1.0.2':
     resolution: {integrity: sha1-RRuzSP5iAICgm17gD1Ez2nD/UQM=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.loaders.loader-ribbon@1.0.0':
     resolution: {integrity: sha512-qhCYlHvLy+U1E9a3kXMnZz7dba2PKMsputdJgE3PldsNG01gH0udyrPeOT6Re/fuWHfzXVU2zN6zDWwi+Pygdw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.loaders.skeleton@1.0.1':
     resolution: {integrity: sha1-4LCHFJkcWhYqauzTcaENE6eznCw=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.loaders.skeleton@1.0.2':
     resolution: {integrity: sha512-xhWgHUt1A7dPES3y2bPNEvtyPlgab7wPx8cxnK/4SEHrbX/ykCtXy61nxGTlKw8yE2Llb1ryHuaILDQ/wcc+SA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/base-ui.routing.compare-url@1.0.4':
     resolution: {integrity: sha512-yt9JwtMF4JWBiC3TlCV8JxWB588vjvHR4LCgiVWXpLRQG9ZFgMqGHCcp7GzxEYklTAWJE3++0AeDIwxrl3xiZg==}
@@ -29494,8 +29494,8 @@ packages:
   '@teambit/base-ui.routing.native-link@1.0.0':
     resolution: {integrity: sha512-yrkm02UxkeCBWyLQC9MG7Jl6JbQrsIBz+9c57mZqAjEcVvQWY2mB3lEY+pNZAuIyOg55/DTqKR1bKQKl6ZAdzg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.routing.native-link@1.0.1':
     resolution: {integrity: sha512-Zwmq5WF5b73CyXo8UlVuPEo2ggak+vr3Co4RJMSB9Wxv5vI0ex6co6hc20W2uUVEzUey/nE68ahm6H7rmQExAQ==}
@@ -29505,254 +29505,254 @@ packages:
   '@teambit/base-ui.routing.native-nav-link@1.0.3':
     resolution: {integrity: sha512-i9uGAZb91MTMNQ4UrxOgyp0GAAfZA0C11Mg+VOUtm9iMlNB3ye/a4ozzsXwUZGAULiUq5LjoF3S9VifBfzfY/A==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/base-ui.routing.nav-link@1.0.4':
     resolution: {integrity: sha512-6lQfoyl3aTjpg08+6dYuVQEzKvAOKXb9oSzoI/lwsIsrfP1YCabQUKBWcgvkxe1c52PO9C9vD5Qe/mz+d/Hqew==}
     peerDependencies:
       '@types/react': ^19.0.0
       '@types/react-dom': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.routing.routing-provider@1.0.4':
     resolution: {integrity: sha512-wCEpPcuHCxl+3fEP4rkF9opuNHD9H+xNJUFrdOqgA2rKe47yiw+OijLbaQ+zKSa5QDpDhvD8QCLJgOkGf7u3+g==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/base-ui.styles.flex-center@1.0.0':
     resolution: {integrity: sha512-kO9scMrQ5AI2+vi9Xc/VMQryBhlcR+RAAsM32mmPQ6cEbE4R1clN9SIASj2BZ2gTca+nQI37+sFvXdefviz4iw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.abs-container@1.0.0':
     resolution: {integrity: sha512-Gzoj5H/OeIetATQt/zf9qmW2mqEovCNbuqR5JE9Isovjt6oHhXnB0tUC2+bXBn7OIiLySTOg63R7CymWC43w6g==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.abs-container@1.0.1':
     resolution: {integrity: sha1-51b87xnd65dXa3utstNjz7HXmtM=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.background@1.0.1':
     resolution: {integrity: sha512-VHPPrzqkHUiYkbief6QtxCbTXUcCh69xMtkbrAsIJXZjrAAN1GhNX2PrErEEaCRIXW1joo06zekyth0+vT1HUg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.background@1.0.2':
     resolution: {integrity: sha1-Fd/DNRswrfBD+PdvbiMsN869QYU=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.card@1.0.1':
     resolution: {integrity: sha512-taJIr7LqtuyIrERv9FeT3+91mSrY8WF+AbtfHttb6J8pE4xV0FaqxVXbKT9wRw06XDi5RUo6LXKMZOldkgR8Gw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.card@1.0.3':
     resolution: {integrity: sha1-aF7Ri1CKHJSj7EUyvTU5xj0mhSI=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.drawer@1.0.0':
     resolution: {integrity: sha512-4eSIGZGllXif9vXmZjMbV++HjA9EU2MzHL9gud+4NXZgj8JCoplqbvkk1Ptbhvs4BLDwPuujY28+dlAosOpXXQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.drawer@1.0.1':
     resolution: {integrity: sha1-NGtL6iO8yNoadw8lq3L6rLtvdxw=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.drawer@1.1.3':
     resolution: {integrity: sha1-EmfvFFxPhsVm6B9oBq1W7S4wzLA=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.hover-splitter@1.0.0':
     resolution: {integrity: sha512-sbN1AgGvc3lzoeWg7KQrYD9lCa4V9s0EctfZSrPCwy/UcHGePgMipBOWJkcNwuq8GGhzSTzH8rP8McWCLUGdew==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.hover-splitter@1.0.1':
     resolution: {integrity: sha512-9WfuF+PSWn3TNFatWWxGM85KOTXHCfj9T8gHSXMlCrWSt2OQ19fzSY2PfKs4Ng+wlYKEOj0w5NvkCpzzSYwyqg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.layout@1.0.0':
     resolution: {integrity: sha512-Ib4sVeQYp3NU8zz6lhhvQ8B9AHb8bSGDaG5qZP36bXI8N+b9a0G+gCX2kFFmFPuAx74HOYnKz3B5xUPH5yTT0Q==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.pane@1.0.0':
     resolution: {integrity: sha512-OUzOlgCzt5pkAN9FcoXzlB+TUuH+5+Hh0EE/7X488rFTDHS6lW3pEgKPsqg1XUw30ivthOdVq7cwnpnB1seRhw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.split-pane@1.0.0':
     resolution: {integrity: sha512-Zomx0m2Gsf9Dl+A3YwyZy1qJO3q6LtI7BTeEWsBLrub9fO0IXMTMjelsK918oAZ3xJ+LOXnEgYYVh+A9CQm2Qg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.surfaces.split-pane.splitter@1.0.0':
     resolution: {integrity: sha512-5/oGHEUOQQnQUi2911fLb/rdFLLDoMy1G4fQ4DNkqoHcahi1a26tCtKlV+7FAI1LsFdk0V+wRp6WY+kX+Qbsxw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.heading@1.0.1':
     resolution: {integrity: sha512-P6N4Mx5YUuCnkVXwpG5UK2/5b56aXJCHq2LRiqambZM/lZbLX2qO+CNolRjYztRf2cXea6/ToUdjAn+BPcwXXA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.heading@1.0.4':
     resolution: {integrity: sha1-tPpsdOpL9sYJhfliT8AZfDG0p0A=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.muted-text@1.0.1':
     resolution: {integrity: sha512-xawuhA+NqttmKRqj0xoDqNAVCmryIUQBpJjIp8LC/0iT7Xo/QAcm5EmrpalCFLhNbcUnQzPK/bwXETz+jFAcrA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.muted-text@1.0.3':
     resolution: {integrity: sha1-Lo8alVavvYuDJ5I1cqccl7d1KnU=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.paragraph@1.0.1':
     resolution: {integrity: sha512-cs1ugxwYUCTFBNF+QSlq206u5ZcfJts3LluDO42hi5R1iQ/o1lyhQhmQ9VgTWE1mXuwGrSzkJ02/S7vigxTzJg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.paragraph@1.0.3':
     resolution: {integrity: sha1-1+iy0XYAMZbJ++r57HBNzAK7hoE=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.text-sizes@1.0.0':
     resolution: {integrity: sha512-mCoVLxG3Hm4hgeHJeNnde/4YxpUTvNPNsKbGozErigUrBTf5cKFvLnDYXlEzGOGwNrs9hqIG/nmm3um9E9/5bg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.text.themed-text@1.0.1':
     resolution: {integrity: sha512-YG/xgNwXuFkTDopsmThwea4zHjHZ5yRlN43s81kdqKAjqouHEcNZzte39A/ZA398Cx+TUrlwbKuBHxMMiijv2w==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.accent-color@1.1.0':
     resolution: {integrity: sha512-IASK1+zcJmULcWGbw57lm8kFH/SkKRZEsqYj/QaxyIKjvnrS/uBXUNDGRqgmkR/IC3Fl8rQlbFxELwASTiSNZg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.brand-definition@1.0.0':
     resolution: {integrity: sha512-1IapashD5oxvRsw5On5eHzx3d4Cf2+u+ajb31ATcnFfaGVEvC/V3bFQ6t3VNnyI2ewOYiEuxGJOboxfZi7M+IA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.color-definition@1.0.1':
     resolution: {integrity: sha512-9JYKPLhxJhsPfA4PkSvoWGlQEb2dlG2uWiCxQuKoRVzM2YivIfEv63BMO8/4xnvGtJsPR/lOrBKDKahjN6jS8g==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.colors@1.0.0':
     resolution: {integrity: sha512-3lKvT0eFMwkOGydNHu8TU2xlRHWHQVzx2Uxk50sICGlIjAcEyIZ1E655qvF8B/KPSES81rj/nozWklslhVBMeQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.dark-theme@1.0.2':
     resolution: {integrity: sha512-Y/fLbxyb8XW7qZ4wAgl2cEmWXceOfaXN/GcfrVZEBqmM6YerlAkNq9RW3bcN9OuhSVekDjApwbDtELsE9WStdA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.fonts.book@1.0.2':
     resolution: {integrity: sha1-TzaJASmrWjLeCze8rnRp8IZgxwA=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.fonts.roboto@1.0.0':
     resolution: {integrity: sha512-a1DUqAJDdyqGIX4s87zW0unmmlvNI+U1vNT2zgm4hfoAQayOFQHwUlA6lRfu/fomyXYFsKhWNwhSu0lIhNsmqA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.heading-margin-definition@1.0.0':
     resolution: {integrity: sha512-gPKAXOWOlBqsQ88z15yOffJOwV1nqtnSTiF/a00OUoL/Pm41yATnzM+CpxaKT4g6LFfoQvnZJHVPKQ/u3loDoA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.shadow-definition@1.0.0':
     resolution: {integrity: sha512-z58KOqj95gjmW48IK53NMlp/NZKhJ3iSQnrFCJ1d46XmimfIe2oQdxFW/B69W+Dc8AyM1ES/pbqLVAmE38uxAw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.size-definition@1.0.0':
     resolution: {integrity: sha512-cOexDIzZvG37G76bn0P6SPfR68UKh4ZlH10fZKJsBcIEs4s9Ne5+zPqhDyjgKCHZVOqIj/0I4EVBFIb8o06L2w==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.sizes@1.0.0':
     resolution: {integrity: sha512-A2PoEhZ/8GYSeypqIMGK0Hu/bcpfDdquxQtkXZ34bIpXdYaYGn0tHIJTAuxJTInWM+qLMBAHQ32p3qkm86IuDQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.theme.theme-provider@1.0.3':
     resolution: {integrity: sha1-XDgFfCRQUlrb2oGup/grBVF+c04=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.composer@1.0.0':
     resolution: {integrity: sha512-2w+T+WdEJWxWbGcqRueoww08xeDrPyWxDnWFho4N7WsxKS6zaHp/u29b18KV34VDJV9hdHcrXzhUoaLXd8pFSA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.is-browser@1.0.0':
     resolution: {integrity: sha512-xvMmDLJFXqO0WwEYtM+zipMFQ7yaQLxDWmUynehfrBERSA8ZaeVfR8DiTPV/X3nRM/OD2Cym4f6UZPhcXLXJeg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.string.affix@1.0.0':
     resolution: {integrity: sha512-cuXL6MNfP7XPJtJZUVUCj50JJpzF/+pS0RRlnWE1B/rNB9tKyu+QfdZQ+kmSAGwQMT1ZfTufo50Gow/suzZavw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.string.affix@1.0.1':
     resolution: {integrity: sha512-jED0/Q4LPDPjJo0r01NuQhcBnlQY4nam1b6jekF0L5NhsCWxVk4pZxnpUfkVi6A6x61lWoMAHvCf2oLEMhPBKQ==}
@@ -29760,20 +29760,20 @@ packages:
   '@teambit/base-ui.utils.sub-paths@1.0.0':
     resolution: {integrity: sha512-SZiCFSzGezESxWl0m4I3WJfX0pmVgjcobOhPL4tGlCmXHqdICQ69nExY7XJsjvNJ57H54UnF/DNEBaSZv2FBdQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.time-ago@1.0.1':
     resolution: {integrity: sha1-ykLJEZKzUxWJWMsLladKg3mcwQM=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/base-ui.utils.time-ago@1.0.2':
     resolution: {integrity: sha1-TyhFufdWQAWqIVmfkMMuS1zz3ZE=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/bit-error@0.0.394':
     resolution: {integrity: sha512-qp2GJ59LpUevArHCfpSvotB2cpUHV4hDAEBGWE0q6MOdESboHuadZMuVrQO5dmXN5BX6tFN7qfBF+pQKHOfqIg==}
@@ -29790,7 +29790,7 @@ packages:
   '@teambit/bit.content.what-is-bit@1.96.13':
     resolution: {integrity: sha512-ivF+CcgEzK4raoHFlPw4c2OTVB9dCX8DDqQusIVkZ03JNke8eofZd65erqdEklWYWzJ3CTjHFPEVVHfGxf0MEQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/bit.get-bit-version@0.0.5':
     resolution: {integrity: sha512-Z2oyZUcIPR73MVbgA3/lZwDPeNf3H0G1qS3KJsG617VB3+zxvEVbfAB8yFUa4Er5GXChW/b/Oq8TyjVQYS/2Kg==}
@@ -29926,8 +29926,8 @@ packages:
     resolution: {integrity: sha512-+lpZQ0KtmcvoH7qa8RgXfOCb0mB1LC330kFKPcN944VWUhP0H89q5/hvUJJG0EbJU2FsrVK+1mU2xWEhRtKthQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code.ui.code-compare@file:components/ui/code-compare':
     resolution: {directory: components/ui/code-compare, type: directory}
@@ -29952,8 +29952,8 @@ packages:
     resolution: {integrity: sha512-9ZUuWeiTINjYc0defmlYJPFlDwM3Nu/wIbK02myBRc0lQ+pRtS6aXWlBMuTJuErmP836WX0wG5GKjc/j2vPUjA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code.ui.code-view@file:components/ui/code-view':
     resolution: {directory: components/ui/code-view, type: directory}
@@ -29965,8 +29965,8 @@ packages:
     resolution: {integrity: sha512-hXDEAnM+ArRR5snPkdNlD7ISQxhq3fH0JBVRQ8yrP648UbiH4AnN4sKqW+cjLftOcg9q/n992eowf4P2OrkWoQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code.ui.diff-viewer@0.0.6':
     resolution: {integrity: sha512-GWe46R4c6gD1H4cYrQgo6tPCy7GX46PZRHR8x0FZ7T7p0HnS1aUXnmODBWaaGFNT3NzFXhBKMmtvPEzK15hf9g==}
@@ -29983,8 +29983,8 @@ packages:
     resolution: {integrity: sha512-VSMsnutUZjYt4cNAySG68Chhr3tYM/JC/6AF6oVLDLnQe5jziy+ktvEvj2JOhivmD2J8irrK74zfJvubMHh9UA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/code.ui.inline-code-compare@file:components/ui/inline-code-compare':
@@ -30007,7 +30007,7 @@ packages:
     resolution: {integrity: sha512-dn67chIMbpHStbItY3TkoZrN9Nz4bVohp3Is83LJucegURRsGVNzVIiajDgBjC8l0gIXO7VEJyDNu8JGj3KS/A==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/code.ui.inline-tests-compare@file:components/ui/inline-tests-compare':
     resolution: {directory: components/ui/inline-tests-compare, type: directory}
@@ -30017,23 +30017,23 @@ packages:
   '@teambit/code.ui.object-formatter@0.0.1':
     resolution: {integrity: sha1-Rwi8T+P5e2iAl40auw21JeozQWg=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/code.ui.queries.get-component-code@0.0.502':
     resolution: {integrity: sha1-9dIl+N7tMk19y1KHuKigBn3Kd1o=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code.ui.queries.get-component-code@0.0.503':
     resolution: {integrity: sha512-KwdnJxvesKy2VKmn3rMCLDOLFOnlPZp9RwgTQ8HKKMb41cUfld0q9kBSPpQqBli59snJjnEM/LDEW8wkQvxraA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code.ui.queries.get-file-content@file:components/ui/queries/get-file-content':
     resolution: {directory: components/ui/queries/get-file-content, type: directory}
@@ -30044,8 +30044,8 @@ packages:
     resolution: {integrity: sha512-tje9qxY5JVCtXZjJC91yDYryxZhi8FXNEjyhk8/QfogokzlHmQkC8ph3gcI0AgIbX+qKISjywkkZLhSqwp46Hg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/code@file:scopes/component/code':
     resolution: {directory: scopes/component/code, type: directory}
@@ -30073,8 +30073,8 @@ packages:
   '@teambit/community.starters.hello-world@0.1.2':
     resolution: {integrity: sha512-qg6NVcZIoaEAZIbT6bJNoZpxj5Z6E9otseBwUpwIW9Wun3RCVairfVvmtl6w8/64R05jn+t8lbmvqdW6LWtXrQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/community.ui.bit-cli.command-example@0.0.8':
     resolution: {integrity: sha512-DxtwjM8ISj3rFZYiVht1endvJDMdNBAoLwyaUyVd0Wu6yY46aZ4sDm2OPC+cwMCxzKgYArzDbKf54clxeTCdKg==}
@@ -30115,7 +30115,7 @@ packages:
   '@teambit/community.ui.expand-code@0.0.6':
     resolution: {integrity: sha1-gxPC+MgJKhab1gx2Xrgurwrf86U=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/community.ui.hooks.use-local-storage@1.96.6':
     resolution: {integrity: sha1-R8/nz/s6XCf9B5YL+h8NHNoE/m0=}
@@ -30128,7 +30128,7 @@ packages:
     peerDependencies:
       '@teambit/community.ui.community-highlighter': 1.96.7
       '@testing-library/react': 12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/community@file:scopes/community/community':
     resolution: {directory: scopes/community/community, type: directory}
@@ -30170,12 +30170,12 @@ packages:
   '@teambit/compilation.content.compiler-overview@1.96.24':
     resolution: {integrity: sha512-K672pxNLsjsMuisAKoaxEuxSyGfu5WpRtjlH97Kx65wWXpHjJBVClZPPPieHQ8Pln+RS8mcqZni+ms0V9Kp6bw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/compilation.docs.using-compilers@0.0.6':
     resolution: {integrity: sha512-kWRwzSBCAihlNdYIR+t8nZEv7fVg2kSOHCFNdgyY3Xidf2GhZmyDd9H7qzZwZmB8vdD972CGZeHgQOIqx4pbqw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/compilation.modules.babel-compiler@0.0.141':
     resolution: {integrity: sha512-Qe2AHlTIBpB32bgiSVyC7K+RvFoPuu7j2hRm4beUJNqgsFWaNhqAlldOU8dVSgy7vcQ7D3+SUm6Yx+HRes/NMg==}
@@ -30316,17 +30316,17 @@ packages:
     peerDependencies:
       '@teambit/documenter.theme.theme-compositions': ^4.1.5
       '@teambit/mdx.ui.mdx-layout': ^1.0.12
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/component.content.dev-files@1.96.6':
     resolution: {integrity: sha512-33SSwl90kkmeTpn85gjXdvcAle+okd4qSM0lxjSVWkVjpJIpoQmxT/y8YiGNC+F728H9HGZ9cAuu7tC9uXleAw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/component.filters.base-filter@0.0.6':
     resolution: {integrity: sha512-L0fPqaAzkBpPnXnJ9CBYkvW6gSdJ8+99NXOsMxbimWHD2FOxkex02flVl7NyK8ZtMUpYdNzN0JepZFldfiH36Q==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/component.instructions.exporting-components@0.0.8':
     resolution: {integrity: sha512-RCPteaVr4Orqm53+tDhjGlNglnB1zV4ZW4XFWoocx8+w9YHR6kMg9lDiL9LTuu7wR6ru87MxXGWo0ctIg4b6Ow==}
@@ -30343,14 +30343,14 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/component.modules.component-url@0.0.182':
     resolution: {integrity: sha512-FDaCfksz8P43SWWWpjDeSG6KJN8iIaME912F4qrHHxPmNXEwQ/j86V6zr7gxNtkJbF9g03VgBufoXMT2WLp3Qg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/component.modules.component-url@0.0.188':
     resolution: {integrity: sha512-rW+l1TRA81xrveAF6ujhOxmFULdMxeEgUtjKdXk8E2zfWCoY7G6WN2JPwnJz1PlBuvn4l6PP/3oiqCoinLCKkA==}
@@ -30400,30 +30400,30 @@ packages:
     resolution: {integrity: sha512-JEcJLzIJ5CHgHUZzwjMO218CfP7pfeOPstYno4gfd3oZC671p3ptKbi5E4xtzT3qJS/iFmpb/o8Slq+dZ6jiDw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.artifacts.models.component-artifacts-model@0.0.12':
     resolution: {integrity: sha512-1dP7x01wqESoyibwFPGZ1FESCyfaYCRJ4qp+t+BWVpph2TToeDnaZntg+xR1ZE5OzqdSlILV0wBfwoWVD51O9w==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.artifacts.queries.use-component-artifacts@0.0.14':
     resolution: {integrity: sha512-aHLuFxy53t9WQy0HVwwngomdSEPBCybp8PKNfDF6WUWtMLK4euc03ZY2HDwCq8mGlFMx1faMJUayWWM6idZzVQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.badges.component-count@0.0.15':
     resolution: {integrity: sha512-GuJBb2O8IgtkyaaWN8VscgJ4sgYM7fB4qwyrB19X9vHUDzDmopxRm8C+xWmNwrjnP9SYDAnmuNuFeOySFwoTYg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.changelog@file:components/ui/component-compare/changelog':
     resolution: {directory: components/ui/component-compare/changelog, type: directory}
@@ -30445,23 +30445,23 @@ packages:
     resolution: {integrity: sha512-s0B5KZQiubxifPbyLNSXWzG2TQ0AnwB/PZLs4ZCPmcMCb0nEPtayDSObDfIEkJ6ViaZO4g2neLMGBDHTQDp7qQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.compare-aspects.hooks.use-compare-aspects@0.0.120':
     resolution: {integrity: sha512-1LipfE911oa7K3hOrH1shVlfmETArnsGLs5+0x5UO5/OM7HTnT/GjhQFsCCD46LmmWfa2kwhc9diPKS6GEjSyw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.compare-aspects.models.component-compare-aspects-model@0.0.12':
     resolution: {integrity: sha512-F+9Ei3+lXNczzLB+Xi3nkcRVslZt397tkxC8kNm1XZGbRLvinil4/A3bZi6WPynHqow9qK478F3VPFbRBXYW1A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.component-compare@file:components/ui/component-compare/component-compare':
     resolution: {directory: components/ui/component-compare/component-compare, type: directory}
@@ -30474,8 +30474,8 @@ packages:
     resolution: {integrity: sha512-emj1vYZdpAg2+MOmTIpW/XpJwdEGzx5x4reY8srTDfns1wA3do83G/xHF7Emm3CcCB72H6YVHs+sB7rQU1zZMw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.context@file:components/ui/component-compare/context':
     resolution: {directory: components/ui/component-compare/context, type: directory}
@@ -30491,63 +30491,63 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.layouts.compare-split-layout-preset@0.0.0-945379716ff7f43a604017c9aec9e3eaceec787f':
     resolution: {integrity: sha512-glSgJun6jOvUushPQyrj0iJwQ8XS6sATBKpfW1XaTUVsBl//41pLFzZoam7q02T3goeb4ULYMJ707Fxd9vRaXw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.layouts.compare-split-layout-preset@0.0.10':
     resolution: {integrity: sha512-kcc0qcoY8ts+v7iF/AH+CkXGab5D4yy0Vo+KXYLRW1Z1lk3iedl+c+t/2795t2WV3bvHxeEBiiYYCHsK2/XO3Q==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-change-type@0.0.1':
     resolution: {integrity: sha1-2Er9FIkcKdYqxW2aeyZ5Gd370Kc=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-change-type@0.0.7':
     resolution: {integrity: sha512-CPhI6FzkmzrcR7JlfiHk0JJBLbUTdBLkxp0xIqswdwffukSaTM5OwUBIV0M5G7JSU8guJyhgfQm/oYEm040miQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-hooks@0.0.11':
     resolution: {integrity: sha512-9XAywfKtnb8kmJCkpAGBsnXmmxbBnILRrpyL/G/slIFAyhTMsOx39b1wWyE5x8rwE1iSN3dDVBJA610ynsaHng==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-model@0.0.111':
     resolution: {integrity: sha512-etehFuDYGMin3Zqh3fLMGy8lO3p5rZ14kXEork67q0GECO442zLfoisyQ77sjB22aL9ahUNY1s9KZkWVb6fbTA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-model@0.0.112':
     resolution: {integrity: sha512-S1QyR4UI8frJoRzO3DWWLod4UlluUAPNbsInw0QeyJkMpFlPt5NuP4GLVRHSpvxzyTaB0eBKy0Twjv9Zsk8ppw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-props@0.0.118':
     resolution: {integrity: sha512-X1nncli5rRllRy3tpL53L6aWh9XvSwsUX1U5jJ3JJ6lDidN0q2degmB95Ju0PeI6iZOAtaolzLWuo9zAV/r1TA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/component.ui.component-compare.models.component-compare-props@file:components/ui/component-compare/models/component-compare-props':
@@ -30560,36 +30560,36 @@ packages:
     resolution: {integrity: sha512-3/ub+VVp7akbSA7zroZqqH9Z16jBbC0dE41NlpPvqyr8WINcWpTJ3gO0rrohT1Ex8HJJz1aUXz8TDTae4zMPnA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.models.component-compare-state@0.0.7':
     resolution: {integrity: sha512-W+78PpMFmZxG5H80NFSku4pVp5cnRXRZyQYGA/M3wSYweS3eDDoNCYo6899iWNDXp2B0OGvRzz1a7WeyavLX1A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.status-resolver@0.0.12':
     resolution: {integrity: sha512-wLib8UX5g///85qPxC9egd9YEIm/LXGzKTyhBSn/mBHAlLO2pF72MV42bYDAdlM0lTBhBxOcKR0Kd/zn2kqTSQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.utils.group-by-version@0.0.8':
     resolution: {integrity: sha512-vdcbUnLJj78JaJFpenCzDyWDWCb+o+nRHk3+R9OtPnZHiynZVJtrOZQYhK2il2eHUi7NbAAHG8azVWj0LIx2SQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.utils.lazy-loading@0.0.7':
     resolution: {integrity: sha512-tSpV8qmOjG4yL69ruWwqq09HD8H8I8hjgcqGT+4G7iiyCTqEIjhWaDDrICaUW+zF74fw4x0UFCVG7NPLPx6vHg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.utils.lazy-loading@file:components/ui/component-compare/utils/lazy-loading':
     resolution: {directory: components/ui/component-compare/utils/lazy-loading, type: directory}
@@ -30598,15 +30598,15 @@ packages:
     resolution: {integrity: sha512-3CnJkhNdwGpV9Y+JLk1TmI5z7RVowUMOz1BJWfiJoBfyvWFv+VhJ41+u41iL3rc4h5D6sZihuAmBpp1LfJRCFQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.utils.sort-tabs@0.0.104':
     resolution: {integrity: sha512-VWI2YxA9w9vfLuUf7IG4SV8Ky1fp8x6OFxZ2DBGcUP6UvUgR6yt72Id/S6st8IaM5Iqv8yFiEIOn4QMzV4ItYQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-compare.version-picker@file:components/ui/component-compare/version-picker':
     resolution: {directory: components/ui/component-compare/version-picker, type: directory}
@@ -30618,8 +30618,8 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-drawer@file:components/ui/component-drawer':
     resolution: {directory: components/ui/component-drawer, type: directory}
@@ -30656,47 +30656,47 @@ packages:
     resolution: {integrity: sha512-AwI1QyPpT/qch695dVA2n+wg9ayLUygairD3kuiovQHr5gvjtp2TcON9zzAlpEsK7I5h3wMuj6hqxC7xmQ7qgw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-status-resolver@0.0.510':
     resolution: {integrity: sha512-Yat0dlR/OMgPIBbMu4cHqy0SV9bKcZtRg5jYOVKdwmyJm97aJDb9rnoBfvXrEGn4dfdRiEycRGkpZcpFRwzLiA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-status@0.0.504':
     resolution: {integrity: sha512-UwcZVLSU5Vavy6PDKlKb/Exxi/RW2bQk6fimYeRQzbMqTmM3y4G1Wr1EGiQYuUWcG5b90cvAO19iy5wtEW+r7w==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.component-tooltip@0.0.509':
     resolution: {integrity: sha512-aXxmDx21xTbmucFFnyfEgHamnafNkpmoX7xYSL6rpRlNIOeTolT3moWXqcBFbGtQquN853gRQIdyQM+PqTt6vQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.deprecation-icon@0.0.509':
     resolution: {integrity: sha512-1rwFIQ8g9gqVEe20rhyTNp7At0cI0cVP7Q22NFhlIMyBVags+mlrbnGxACBILRLt5aJd4P8Z5CquXNH1CQL21A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.hooks.use-fetch-docs@0.0.21':
     resolution: {integrity: sha512-0s3gwLlDlBhiPY942JsGjgxOKigltrtRD0oamHSEHNqil4jcS3rhhNwmJDwxJlXr4BHbFUEv0wsK+T/Cc6L7ng==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component.ui.version-block@file:components/ui/version-block':
     resolution: {directory: components/ui/version-block, type: directory}
@@ -30716,8 +30716,8 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/component@file:scopes/component/component':
     resolution: {directory: scopes/component/component, type: directory}
@@ -30730,7 +30730,7 @@ packages:
   '@teambit/components.blocks.component-card-display@0.0.24':
     resolution: {integrity: sha1-OlVc0FyFcCB5yfe3qAG/tJbiAco=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/components.blocks.component-card-display@0.0.38':
     resolution: {integrity: sha512-DJGL33Mb8kfW4u3T+uYNJ0xw120fq8VQrl102tkDJ9wpNq8WutQQfn9AbnSqGFFg3ASmamiZbn6jXX3pJCQvNw==}
@@ -30756,7 +30756,7 @@ packages:
   '@teambit/components.hooks.use-component-count@0.0.7':
     resolution: {integrity: sha1-CjYLTYK0d4z4soJFrz3oU0+z81M=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/components.hooks.use-components@0.0.10':
     resolution: {integrity: sha1-sSRUFzKDbhghNcEX8/UteRwCjdM=}
@@ -30764,7 +30764,7 @@ packages:
   '@teambit/components.hooks.use-list-components@0.0.7':
     resolution: {integrity: sha1-rj+nJVVF4Wp2GAPOkzrVdAt5WKE=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/composition-card@file:scopes/compositions/composition-card':
     resolution: {directory: scopes/compositions/composition-card, type: directory}
@@ -30789,7 +30789,7 @@ packages:
     resolution: {integrity: sha512-UUsL6kF4x/ZjeSHWSLkuu5WEzdm/f+HdImmlwlC88FdHrTrZlu56ui1ImyeE7BFcnox+STl87dRwpUlaSEQ71Q==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/compositions.model.composition-type@file:scopes/compositions/model/composition-type':
     resolution: {directory: scopes/compositions/model/composition-type, type: directory}
@@ -30806,8 +30806,8 @@ packages:
     resolution: {integrity: sha512-aqJ8wdWwtCUIvtNjsOxUpqfvhOGW6zlMJPnHwjBsp+PhARA/5fllTWkBXwxz6B3megz6E99YNUJTT7Ht06oiyA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/compositions.ui.composition-compare-section@file:components/ui/composition-compare-section':
     resolution: {directory: components/ui/composition-compare-section, type: directory}
@@ -30827,22 +30827,22 @@ packages:
     resolution: {integrity: sha512-0y3ZMibn8qRsgs8Iz2w7bl/2qAnjifwxmaiTeddbKWXF0mVdQgijPoja9SFWQMxaPIdzkQcmLGk54QUrka8BaA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/compositions.ui.compositions-overview@0.0.10':
     resolution: {integrity: sha512-Mzr6QQh0fw3quBjC21uNE2CSHrbSTJpzecgLe/kPEuos8pB4IhCQdSbq8NnSOBBpji7inHNXLDe0cQ+gF1WszQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/compositions.ui.hooks.use-composition@0.0.177':
     resolution: {integrity: sha512-yY48Ygp2veS7hIV/4tG2Nurow0/2uAnfhzG5YpEE/gUGjpGndv5Rm6OtyV/FavjCJy2EMls/qUtuwzPGL/BnTw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/compositions@file:scopes/compositions/compositions':
     resolution: {directory: scopes/compositions/compositions, type: directory}
@@ -30866,17 +30866,17 @@ packages:
   '@teambit/defender.content.formatter-overview@1.96.11':
     resolution: {integrity: sha512-UOGIyDIKRw+OCRV6OWac7/Cb3op81hN6f/7pUti8moqODcTn0SquL14103VpuQNkpSjxgF6hMBQXfBUsUOqAsg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.content.linter-overview@1.96.12':
     resolution: {integrity: sha512-uSjs8jC+Ub2EZEMz1J/pSQJhI0Hkd9oyN0ycfEaBgg7g1oY2OteXGhclL2i4vOU53mQgTwwdBaQa+rL6HzLlDg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.content.tester-overview@1.96.12':
     resolution: {integrity: sha512-ChfeWpR3F5Xm61ridK+apG5U6/FnYHHyfuiKbK7iH9vcv6pR1FVsmuB3r2bjlFaj7vGibrT0rsAMfDD9RwrOEQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.coverage-report@0.1.0':
     resolution: {integrity: sha512-dI8yzpp914tPCo8vKJhHKWEdMUX+9yi+510WvwOqR+PBQ0M40lyMPTWYGgbU8nxJ7mIP51x5ZqTBxHIcsQl7ow==}
@@ -30884,17 +30884,17 @@ packages:
   '@teambit/defender.docs.using-formatters@0.0.3':
     resolution: {integrity: sha512-CZTZBzP7LT0fZ6RzILXMSwO7LGa/acU9xkp69JKeHz1xLXe+BlGegjGSnKTWTTWN2uEokObWy3Br8zA/N7Bx8A==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.docs.using-linters@0.0.4':
     resolution: {integrity: sha512-gaJtltHLVvT6d+XHeyBBnkfZDwFXIMvbM6j7pFW8Vtce3SqC5cROUsR8Svfojn7kmyOxOGEHOpa3avW7H/5qew==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.docs.using-testers@0.0.4':
     resolution: {integrity: sha512-kb0SVaabJfcYfYZ88vp23TmBY9XsYJYUCPxEv1du+KxAMlRLv5eiCHknKGnAaT4Nd0XSZ9ZKcEyDPiSq1/AjXg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/defender.eslint-linter@1.0.60':
     resolution: {integrity: sha512-pmw6X0FcT9Qzg4kFhybxc+aFa1ZHantyE51JcuSk/SOgOID4GmXNzFN9G9Uio2OjTp6IwLg+UcgEQukgBJwOeg==}
@@ -30941,8 +30941,8 @@ packages:
     resolution: {integrity: sha512-chzlN/7S5sof25dTy+FpmMA6CaADO1PU4Btehb2eAqXw4zwhzEb0nw2NcnWx1aQ5AxD2gY6jSZBx4mxBeJc04g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/defender.ui.test-compare@file:components/ui/test-compare':
     resolution: {directory: components/ui/test-compare, type: directory}
@@ -30954,8 +30954,8 @@ packages:
     resolution: {integrity: sha512-o2wqkPkmRD667f94rqi7uVm79SE5eBHN6op9ZTz3ZrmU1qVx4Je4LsS98x7l6y6HJjKosz+lokDNJdJg96fsXg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/defender.ui.test-page@file:components/ui/test-page':
     resolution: {directory: components/ui/test-page, type: directory}
@@ -30967,15 +30967,15 @@ packages:
     resolution: {integrity: sha512-6vmQic9dcCHB8ma5bWl60rOXzBR66+wgzWYFPx11c63/77wzHPWhCApTtNtD4MKbKZ7UZFF8iMTjYYyAMGcfSg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/defender.ui.test-table@0.0.512':
     resolution: {integrity: sha512-7ZRL66vCgO9eQh97Vhu5aSDHcHeDyT8tvkis2Jp+xgRzLDJKe9yisg+qcjKyvqgwyoH3QGDydLZEpEbUT+5omA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/dependencies.aspect-docs.dependency-resolver@file:scopes/dependencies/aspect-docs/dependency-resolver':
     resolution: {directory: scopes/dependencies/aspect-docs/dependency-resolver, type: directory}
@@ -30998,7 +30998,7 @@ packages:
     resolution: {integrity: sha512-PsA3S56Zw6mMKuUm+RkQ5HzxrgEC0XzBSlICjgejpjXqSA8eKFn4IJfhPCpH4KPeaCMvWIkaRoJ5FZZMDYSJqw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/dependencies.pnpm.dep-path@1.0.1':
     resolution: {integrity: sha512-EqGEPuPNyfBHVPkOakxrG8bvRJ1ta5IGpZExM1p7wrLTQ/E//FEWsrHD3ZOXe/LLPixsWawlMhj/jCtLuRPrHQ==}
@@ -31027,171 +31027,171 @@ packages:
   '@teambit/design.buttons.action-button@0.0.4':
     resolution: {integrity: sha512-yQUtq8vI3Ri3I2y0V5VuPyNv8/Z5WqUdDHu7M5wjxJLp+QNa3RQHhzZ9Y4FhDSAedJTWE/WrPKWtcAGilIhCFg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.content.collapsible-content@0.0.10':
     resolution: {integrity: sha1-qdu/gvXFnlNjgm2OIhvH141fUTc=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.content.table@0.0.4':
     resolution: {integrity: sha512-RNxBtzhqEXcH0k4imruCTTYGeSG7q68Syt8Q13w5MvbuJfUZArbz6tgbf+7Khu4j7V+/kXko+v4WR2jVl8TNcQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/design.controls.menu@0.0.1':
     resolution: {integrity: sha512-5dDeADegaP7DvwBOMHKZ5G7Ygdbfyx0xOtAipj//UTSbM22hn1zxbRTf5dHbEmcaQtHdrUrmUpR2h7aGP98xqg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.elements.icon@1.0.18':
     resolution: {integrity: sha1-7zFnvvFUjDI+XquZyPDODuL1I1Y=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.elements.icon@1.0.24':
     resolution: {integrity: sha1-E5RHg/MkpEnxu4q/iNzweEfD7Qw=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.elements.icon@1.0.5':
     resolution: {integrity: sha1-blViHnlGeQASLRUR/mum3QbdXoY=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.inputs.date-picker@0.0.3':
     resolution: {integrity: sha512-N3e+SXJWNhiLmVxgqXZNw+DHPSIjxhnEVle5/mkqA3WAZrU85hY0itt2urAw7gsmJNmS9O7jeXopzHrSsZUxTA==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.dropdown@1.2.10':
     resolution: {integrity: sha1-1TIt8cwqQpiR9YywJC7oXyxBoik=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.dropdown@1.2.16':
     resolution: {integrity: sha1-sOhj24U3VPx4eMpsfD321XHIvno=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.dropdown@1.2.18':
     resolution: {integrity: sha512-MOSL75U5cwaI3au3G0hQ2I9REsUCxBWO3uQe0jex5LqUZOPhkTFtLbxH4NaWcsa1pijsL4H4mI7KC1jSA7wZqw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.dropdown@1.3.0':
     resolution: {integrity: sha512-+RWl0cW7Kk+L3hi3X7H2sc+NDcSdV89wUp22vSBnAXtHBVS0ZOkRDbPpkO4maQzfc1beQRdGuHQjAIaB0jm8pw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.dropdown@1.3.3':
     resolution: {integrity: sha512-LybOKnQqV5lppBQab2qDth+ywO9m4+/dJYIxeQjErxqVlS7aPyeNGjWFspo2UBSNZyZxatv4bg3w4+NGpsqsSw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.input-text@1.1.3':
     resolution: {integrity: sha512-fD62EztFHLXlWPtLUBtUDCeE3v4MwwX8G6qZ7bUiDP1UgSOV2ku9x83o0oH+/K7/phAI1858B1TNPts91GDFiA==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.input-text@1.1.4':
     resolution: {integrity: sha512-rqP+ZuD1/NQtbvQZnEP1zndHSqkVi4xi3heQQzvZpFULVFfRdt19tbhCeW5QGcAB0EOdynwkJkA2WDgCqiIp+A==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.input-text@1.1.6':
     resolution: {integrity: sha512-rzOI3At5Jwp5nb0I9ysTr4q8QPo4MeYNQuRGlwRpV994qAP3ngxrP1+INzWl/EmwMzsUei5OGXLb2ev5TxLD0A==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.selectors.checkbox-item@1.2.0':
     resolution: {integrity: sha512-64kiAM/wUMg6Mcbo/GP2WTs4Q6kg6Ti1yE+7nBPVIgcc09AU6XXuPhS2gQewaf4CJEg2ZofaXh23oORL4x+JWg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.selectors.menu-item@1.0.13':
     resolution: {integrity: sha1-f1s7UR0l1BTxhFDOPH2VMM8GHVM=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.selectors.menu-item@1.0.15':
     resolution: {integrity: sha1-nuVoV8dwvn7DVoVSNymTtYv4jJ8=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.selectors.menu-item@1.1.0':
     resolution: {integrity: sha512-C5EZld0rLAKt+/aZ53tAtxtKkmqDT8RQWVkmJtMOccQ+AiOi4GLJiPrnHzs4+eu+ltXlDgLP/58ygSwtrvvCgQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.selectors.multi-select@2.0.17':
     resolution: {integrity: sha512-rNDBH7niH8ROQmeMwempCzQyFSXO6c+6gXTyhjeAmOomb8SAwx+fjRy2xuOucnEtCXZWt6b9VrWLMmf2QVNVEQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.text-area@0.0.20':
     resolution: {integrity: sha512-aKm+aQF/Ff/+21CnrpFijghnF8sIfvWCha91Ib4oLmvcbJt9hvs98HXSDXZxEa99YfTSraZpncu/wgS52J7w7w==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.toggle-button@0.0.16':
     resolution: {integrity: sha512-rrc4RCOdeKg8uRE68jBMnC97GDAZw1/8meumqkthiHvz7VDOGdrM4RTQFLDSUHlEjOoRiuJVvyoAz/PcZClM6w==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.inputs.toggle-switch@0.0.9':
     resolution: {integrity: sha512-QVu4V4CQT5YOykHvf4ALy2mzDKUHzzKLFgPaIG0uFD4pGXNFf8snfQlL+rMUEl7SIKFKeTM2SmRww+O4VzLM6A==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.loaders.circle-loader@0.0.1':
     resolution: {integrity: sha512-1TZYYaks9lmsZJcL6P4roZkSJ8qKsiYZfGhwPFj5wdXwjk1U3s76RkfCLZhbNsIT33rjR0CuEP/uh9G3tQUFdQ==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.navigation.content-tabs@0.0.5':
     resolution: {integrity: sha1-rK2cGFleulDhSc4whU3PkuCZyEc=}
     peerDependencies:
       '@testing-library/react': ^12.1.5
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.navigation.responsive-navbar@0.0.1':
     resolution: {integrity: sha1-XcXtpFdOvn4Gs7wKdgDmvCKGVCs=}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.navigation.responsive-navbar@0.0.8':
     resolution: {integrity: sha512-sy0i7lZoCJ9kndYuSwr/jtueyziCOHknQE0PSOzEquHt4onr5n7FN0yvum/e+jDmbxk2z0uk1iuynSr1SOrZ9g==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.overlays.notice-tooltip@0.0.16':
     resolution: {integrity: sha512-yJUYnZhVac4ObHMqFoPmtW/ZeOH3RrP99Cy38JG69gauIFzCyS0r7U16KJB60L9OF1HHYdA1LIv15hTd28XoFA==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.overlays.notice@0.0.6':
     resolution: {integrity: sha512-3RshMzOeuTHjmrGMicYA7A9m1TUf1uQZ4qSpK/417T+mUcPYy0hWkidUdkpnYfT8x7W5ykpVDgvKMvdiSxMOhA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.responsive.breakpoints@0.0.13':
     resolution: {integrity: sha1-GuglhLZIgJkS63O0GsgDO9nRdGI=}
@@ -31199,91 +31199,91 @@ packages:
   '@teambit/design.skeletons.base-skeleton@0.0.2':
     resolution: {integrity: sha512-zfHyaD5RGB+JP7EO/LgNKcMB1bQ29v6RnLnEqU9CLqEhxKXP6EETp+mG+jztySNLDQ/m9x6RquIMrsDWAPEowQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.surfaces.selectable@0.0.26':
     resolution: {integrity: sha512-lP2vUWXDJqYgdgJzrbKnGQTmhStRNROEffZxOlwPUcoByKyRnnjwMb7pewIlrvEi/ML8mfjS3iyOK1gTb04R3Q==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.theme.icons-font@1.0.2':
     resolution: {integrity: sha1-3OFd0NljymMdPHseFC448u/k7oc=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.theme.icons-font@2.0.29':
     resolution: {integrity: sha512-FldFi4JQdFHdXv0ZlJ8eDCCJVac8qwqb5MQ00yQH6VPV8KEpAxPohKuXggx8T4YBN3b7dU4SbehoatXm7qohuA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.themes.base-theme@0.1.40':
     resolution: {integrity: sha512-X4Lt9tM9A6UWhE4xDZo6DGnVstj5D6u780gB+YSJrlPa6qo9FMhxlkj+CozLZBygUekFm//XBs9Mwbyh4LZ0yQ==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.themes.base-theme@0.1.60':
     resolution: {integrity: sha512-4VqAIdm/sAFdf5B7LvUbJf94d95sz7q808dIWR0nOlB49X7dWu0ovxamGj56UdCLkWu2KcyiZmPzY/tKNmdHVA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.themes.dark-theme@1.91.64':
     resolution: {integrity: sha512-bc6wd36ofYqbopFCFIWbUOcNSN+ysttos0QV7dGyiOXMzGWetorsHK0e0oWViyVu+E9MeJXChKrRBvNODcX2Uw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.themes.light-theme@0.1.61':
     resolution: {integrity: sha512-csXPwIlQ+RN43kN7a+CUtKN9/Vw8k/n0KfvDhnJ1ahlN1+6i5YVn1yDyHesipI7JEisCOjepfmFigT/UmEKcvQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.themes.theme-toggler@0.1.69':
     resolution: {integrity: sha512-aQpLeUM/07KovUG94NUuudT73pdL6feo/aZOglU8/G4pp6NsWy1ucEGMnmoH9MGA0sS8cqwdn/6Fk9obcWSNvQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.typography.text@0.0.15':
     resolution: {integrity: sha1-nh8HyUQD19A5njwNWjU9VoBriBU=}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.typography.text@0.0.7':
     resolution: {integrity: sha1-2rY6wA4KghoxAaX3g+/vmJWMnwE=}
     peerDependencies:
       '@testing-library/react': 12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.alert-card@0.0.27':
     resolution: {integrity: sha1-IHXafKOZbTTx9eC4iibQLr+MP4A=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.avatar@1.0.16':
     resolution: {integrity: sha1-VdvPJ3drC0gVj81ozEeHmsPdWy0=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.avatar@1.0.29':
     resolution: {integrity: sha512-kNw6z3UXyDDZDq1zntQEILjyhgOEHuzwacRsXr7BmMo/lgVeuu+1Uwk7MV64sdUt6Dg4NeQpO5MeOLRlvxB1Iw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.avatar@1.1.26':
     resolution: {integrity: sha512-RqNI40niTPnzxRLKGa8WpMU+8If/rQ/xNMJDKqSZ2Uf2lQ4dMPYOxGte9Az2SFJt+PehT51/yqD2A3BQZ9tJOA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.avatar@file:components/ui/avatar':
     resolution: {directory: components/ui/avatar, type: directory}
@@ -31305,300 +31305,300 @@ packages:
     resolution: {integrity: sha1-lDAh4FHDGWGY/vsT0cMkjpyvbIM=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.contributors@0.0.514':
     resolution: {integrity: sha512-N+ZE+MerUY0IM8kGttID1fXRD9syrDSOS8do9mnjQNl0EgsfMW2XTyc9IoKnIcOUjZDZx9z73bk6EE7RQrsS7A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.elements.level-icon@0.0.20':
     resolution: {integrity: sha1-49zehFhJty3QSPq98CIbd3e/Q+A=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.elements.level-icon@0.0.21':
     resolution: {integrity: sha1-hSU1jeZ13qT14LUFH3LO7rA9El4=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.empty-box@0.0.364':
     resolution: {integrity: sha1-6HrW+RyKYpznX9bF+kebbQjnwZQ=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.error-page@0.0.369':
     resolution: {integrity: sha512-rsLJUVfwng7ckL2K2jOi3672AMUGohXdY9RwYHLVMRldixq1lUOj8n1h+QgurihnAD2d5FEEY10Fx+pzh1PRjg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.heading@1.0.20':
     resolution: {integrity: sha1-B5d2VW9j6xZ2yn+S6h0pkYoKq5k=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.heading@1.0.26':
     resolution: {integrity: sha1-S40yApf1PWU3bH0KPN782VBZiHk=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.icon-button@1.0.16':
     resolution: {integrity: sha1-4guwxtPII430l1WuK5krEgo4PUY=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.icon-button@1.1.15':
     resolution: {integrity: sha1-t2miG1hmgZa2WhYHCra9krURC9U=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.icon-button@1.1.22':
     resolution: {integrity: sha1-C61/K4G66Rob3jjVJzIyseN08Vs=}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.icon-button@1.1.25':
     resolution: {integrity: sha512-XjytQvCYHhuFhMEEYgY1/MeMn1u0ArVlDzjYYEFik+sS8ACNJ67wxlSeL2g+I98iuit0WSIkqBRLyLWksG+fdA==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.icon-button@1.1.26':
     resolution: {integrity: sha512-WsIJFYq79U+jNj+lPudJEzlKAxUYPOJDfn3tgZznV9uG5d52yhMmHwF6ZUupdEXCTDcgkgNNG7hVPH78xhVFWw==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.icon-button@1.1.29':
     resolution: {integrity: sha512-xr4/CVVaGSsoaEDiPc2m5176+Kyd7JiSZSLy/YVgClLUDhKA39N4RqomliGFlew+H/xWDh/nSK64QaAsnKX9Eg==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.input.color-picker@0.0.56':
     resolution: {integrity: sha512-nQPfzXSMHAfUmWogeLuBF4gAeOX695FG7ZCOqVLwyK2DzCoUxO3o6kxwhpVTbsWYxraBC7yRYD3oLtOZlQ9nhw==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.input.option-button@1.0.13':
     resolution: {integrity: sha1-DuxxZbwnsoFsCznM1mwe9+mb+BQ=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.input.radio@1.1.13':
     resolution: {integrity: sha1-J0jdSdniS8arJKbkiRb8hicj224=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.input.text@1.0.13':
     resolution: {integrity: sha1-yDzLGDQq/e1iPljU/m+BKm3Bp5g=}
     deprecated: No longer maintained, use teambit.design/inputs/input-text
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.input.toggle@1.0.22':
     resolution: {integrity: sha1-sZZbXKMPMfvVRgYhFgBW3jZT6v0=}
     deprecated: No longer maintained, use teambit.design/inputs/toggle-switch
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.layouts.sections.left-right@1.96.5':
     resolution: {integrity: sha1-Ni45JBGn55wSYuT4h3fGTmu02WA=}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.navigation.link@1.96.12':
     resolution: {integrity: sha512-owTyuElI8OuxlpfnXmeGeN7eVA4bg6UyhYMO0PM7wdU2An7lemOf+eMmaC+p+WdEUr6VOYZ1EtRcgOjLUVJ5MA==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.pages.not-found@0.0.371':
     resolution: {integrity: sha512-goeGQAMMEfFtHUfyzk2bh0UvT2POisY+6PJ7+dOWczFmhl5ytrakVHsJQC/Ivzj/KAxBRxg5uqqOzSEzx7ouNw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.pages.server-error@0.0.368':
     resolution: {integrity: sha512-D5t5bFLXF6b43/tUyZPhyVKhgOB4xmEpbI5u1Yt+2L4wUQ6XrUGt35YitbnokkB1KPFU0qyjkF9Ny6iumQURnQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.pages.standalone-not-found-page@0.0.370':
     resolution: {integrity: sha512-Foo42ENhrixw2urPZ0fPd2Dzxj2xOYfI/1JLYuAk7S8rVa+NlHXwH3ae2QmNx/jWPUumD7c4AgFW/Q+6pNrB5g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.pill-label@0.0.356':
     resolution: {integrity: sha1-9o8B9qs+jlvQ9EuAc2Jw7q6UtuY=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.pill-label@0.0.360':
     resolution: {integrity: sha1-MEQqczLxoXaSZxDkOj5CE/19h6w=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.round-loader@0.0.355':
     resolution: {integrity: sha1-mnyr1oThLKpyZJkwXDiC5Mr/Au4=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.separator@0.0.354':
     resolution: {integrity: sha1-94jUQ9U3hveieBihtoaWedM2yiI=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.separator@0.0.367':
     resolution: {integrity: sha1-zSsQuds+d5vTSfR5jNybDINibd0=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.skeletons.sidebar-loader@0.0.4':
     resolution: {integrity: sha1-K1dhTThqMPnGpf7CeI1QGZi4J7U=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.skeletons.sidebar-loader@0.0.5':
     resolution: {integrity: sha1-sBBF6pqIRK6Rr9shYh6etygWzJs=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.colors-by-letter@0.0.30':
     resolution: {integrity: sha1-F5BwgU/2w2aFfe3tAR1RJW+hdCo=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.colors-by-letter@0.0.41':
     resolution: {integrity: sha1-6Xb4MfnYkNwns5OpivxANSsNSNI=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.ellipsis@0.0.344':
     resolution: {integrity: sha512-SwTlVagmcCvedxD9hrq+1pt9MxkYY+GfYAyF4BUsTjKYAv37ZqOX8dqNgmkKhKlTBXSAw70rfGDQ5BBE8Ptipw==}
     engines: {node: '>=12.15.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.ellipsis@0.0.346':
     resolution: {integrity: sha1-tvLAoURNuXdsEZlXLxvewQlj0Yo=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.ellipsis@0.0.347':
     resolution: {integrity: sha1-LjDi1VsjWOmDi1kN1l+C+Ef0ArQ=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.ellipsis@0.0.357':
     resolution: {integrity: sha1-7ElER+9hfOnjVZ834tsgNMseDQY=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.styles.muted-italic@0.0.44':
     resolution: {integrity: sha1-uJlo9PPuh2V0z5RYLehmk1KGxvo=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.surfaces.menu.item@0.0.354':
     resolution: {integrity: sha1-pkIlmHpKWiyhN8zs+JKg/J+2aQQ=}
     engines: {node: '>=12.22.0'}
     deprecated: No longer maintained
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.surfaces.menu.link-item@1.0.13':
     resolution: {integrity: sha512-cCYSvM/kK1IcNUenBNkQ7KLsz/7AgpjgExTao88MT2l3/NMjDwj+hD2Mjti5q596tXLWw4DU6aPDHcKrOqw17Q==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/design.ui.surfaces.menu.section@0.0.357':
     resolution: {integrity: sha512-w/rp0R2JUwKpWRQutJ9AEbDK0KWwt1T9/GPW9QXDEQf+eiUJjsFViq/ABNtZYLbdUZZONddtJiEshRDmmqgsWA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.surfaces.message-card@0.0.18':
     resolution: {integrity: sha1-YQCRjEcZlqadnvmy0m8ZnhHGcOE=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.surfaces.status-message-card@0.0.18':
     resolution: {integrity: sha1-8Gb3McA3b//dd3f7gJf9ROqTgpM=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.time-ago@0.0.366':
     resolution: {integrity: sha512-6B4wqNYrEFyJjtHA8TxrKT8nq/fbJcPLWWaCPj49w+tql1jS4+34+IOA0fxTAWo8QsZ2XgdTpkzGKDhIAmIWJg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.time-ago@0.0.382':
     resolution: {integrity: sha512-/nO87IalKJwK133mQtN/QSaSp8g3w6wak30vRpf0rENyekETvMHXlslXX1Wgf/lPBK01d6itOEtOfg/CIlo2Jw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.time-ago@file:components/ui/time-ago':
     resolution: {directory: components/ui/time-ago, type: directory}
@@ -31610,48 +31610,48 @@ packages:
     resolution: {integrity: sha1-OA4fKc63w/KyZwVIpb4/8Gkt0tA=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.373':
     resolution: {integrity: sha512-QAYBR4iei3SIcGF6y2UkH3HJMqcNNBH3Az+986/8jS7nclU7hFfgze29CUIcxkPUrM7zCwDxhoj30/6Vq4k/sQ==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.376':
     resolution: {integrity: sha512-K8eLOE5MqnaU5KbKavhfe1sGdHJHykAGdRPuykGPkjlTK57yjTtPDYkZtjY5q2eyCkt7Yl21dKWmBMbItZrkbQ==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.377':
     resolution: {integrity: sha512-s3r+LZK6jz/LQNcf5wEB9r8h0jtwliBxWZyHd4uXlP+hJgDl5AYsuIfS5rxOfumUf7i24aM+JXOc0sRUMjf+oQ==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.378':
     resolution: {integrity: sha512-vrhBowtGhuYdjih9eujugfeq6+JrUzsF/fJzUM96KAjAl86HTik4mSsK7eLPi/XFicmvgDyrS5Kp1dcPKG/2Hg==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.381':
     resolution: {integrity: sha512-VC+LRGvv7qfjNgKz+LthABGBApDLEhZtLFV4SjWoPuQHMHDiFMVo/oz/4ld2PVq+hIwwNRsmtdAxkfiUDV7MCg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.382':
     resolution: {integrity: sha512-B43Ak83ANo4kdUOCcGRimuRn42LFITyJ31D6M256tRjWVQCZD6R7sUQo0uP6QgXSf8DnXCJtKpTTM0NECtjL5Q==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tooltip@0.0.383':
     resolution: {integrity: sha512-2t+xJEeI2Pvd/2mCpZ+2ObTpeLqevae2zYRKlUsiQ5PzDZEe9+FEYpSjxkYKo4kzI7qyqABNKVYAggzBEF8Slg==}
@@ -31668,16 +31668,16 @@ packages:
     resolution: {integrity: sha1-Kp0MIgNQpp81LGK/hyZsTA0o094=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.ui.tree@0.0.16':
     resolution: {integrity: sha1-d84RTVgJt4dhZ1J8UwcEVWwI1oc=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/design.utils.hex-to-rgb@0.0.0-d5245aedf06a35c309be4ae7ac3faa68637d4db8':
     resolution: {integrity: sha512-auySV6X9+tq4U5NuhyDjwO26i0fKquwh03DDT0MgIEowfRgXlKKWUasy++C6pxNLrJffX6uHGMBfDuYQ+Pam9w==}
@@ -31694,7 +31694,7 @@ packages:
   '@teambit/docs.content.docs-overview@1.96.8':
     resolution: {integrity: sha512-Wis/EpM8A213QMm22KPUOoEVb+vgwKjYj3szR2TBMMfFIG1wKBuhRzFzknlGiQMnVX4AqunZjd13Vx1TviJowQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/docs.entities.doc@0.0.12':
     resolution: {integrity: sha1-QcOwLxOYF0onRasI3QprayQsvMk=}
@@ -31708,20 +31708,20 @@ packages:
     resolution: {integrity: sha1-S5yRjO0ZUXHcY857BVgVxWHwx4o=}
     peerDependencies:
       '@testing-library/react-hooks': ^8.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/docs.ui.overview-compare-section@0.0.102':
     resolution: {integrity: sha512-SIwGM44ChVsQSt2lF4eo//xL5XVPHxhZdPt7hkZyYC4QJO6Sm8CmHXRm9UpvnOGnyZccjKdr4F7s1Qksu7Z2sA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/docs.ui.overview-compare@1.0.12':
     resolution: {integrity: sha512-lYMhfajwmjmMCx34xWVWSoEL5LxP8gbWj7QUlwyImTqB+mvZJATGhuPBMs9PXa8R13tD/RhK0QsJAM8J0I6YaA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/docs.ui.queries.get-docs@file:scopes/docs/ui/queries/get-docs':
     resolution: {directory: scopes/docs/ui/queries/get-docs, type: directory}
@@ -31731,12 +31731,12 @@ packages:
   '@teambit/docs.ui.zoomable-image@1.97.6':
     resolution: {integrity: sha1-OOu1rAZirK/u9+BJjXk51ePr8Gk=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/docs.ui.zoomable-image@1.97.9':
     resolution: {integrity: sha512-wyGDLLfJdB5V/ltLEaQzQuaS7D+moHUkXVMpe9hcqBhQW+2peBDl8Cq+RQXytFFsKSx275YLZud9cWPuaUJINg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/docs@file:scopes/docs/docs':
     resolution: {directory: scopes/docs/docs, type: directory}
@@ -31752,64 +31752,64 @@ packages:
     resolution: {integrity: sha512-4+mY26MV0xku9CA5oRczHE1qTXK2eC6UyKV61ZSwbuU8kAyUHKof6GF0/4yFgXgg5D9y9Ps0p3S11QE/oXHZbA==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.content.documentation-links@4.1.3':
     resolution: {integrity: sha1-wgJhlccTF7mlyr89PRVFM1JE3sA=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.markdown.heading@0.1.10':
     resolution: {integrity: sha512-zhzXtnddTcWeyv8GYYreswEkJMTlsH+3RT5DsnrmTT4rUAXYLYoKhgoaasmpWU/2ucT+jMq5xRAt46olaXdO9A==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.markdown.hybrid-live-code-snippet@0.1.16':
     resolution: {integrity: sha512-MwEMKS7Cu+PSzb3XeXpfArgYLfqpwFrvh6Jdwv07jTZ1+KhukgpcgEkElxcOliOjtVDWVhkO+mzPP5q+eo9S5g==}
     peerDependencies:
       '@types/react': ^19.0.0
       '@types/react-dom': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.markdown.mdx@0.1.18':
     resolution: {integrity: sha512-DzLmGpOgFRQSmUoPCh8NoJpZeiDtKhyGyUg87RFu5K8kfglGPXtqiiVopMTSDq/rscwuGvI+WxCFx+TadJaQNg==}
     peerDependencies:
       '@mdx-js/react': ^1.6.22
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.routing.external-link@4.1.4':
     resolution: {integrity: sha512-Y3i5aSKtI6GpQmlgJjYmNKcBblK/vsLISQq6/wqvpTZ8aT0UOAw79H8lskcLdcfLW8gQW+iN9IW/t7hLeA5fkw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.theme.theme-compositions@4.1.5':
     resolution: {integrity: sha1-y7zK/xWaoIuGZjLj/+BmvOcXhQw=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.theme.theme-context@4.0.7':
     resolution: {integrity: sha1-B0ApBXIxGe5+UHePneIMg6OZ6eo=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.anchor@4.0.10':
     resolution: {integrity: sha512-AnHP7uIruJrP7cr4jKW/YDyTRBoo5pXKJChR6REvaDZdtKC9CuPM3fmQsbeT+JmmXqtcwZ/ucWhDlRK+LSxfZA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.block-quote@4.0.9':
     resolution: {integrity: sha512-1DLt/R6/l0eRvOed4FSLv7R4WrC6dM/W2Vbf1BN30AVHtwg6sXp5H5xG76CuCrMsuwc4PPCaVvz5/Niw7YJbeA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.bold@4.0.9':
     resolution: {integrity: sha512-UZVCWz8ng4mBsn8q5B8JxCKwKxFRUiYg9cEcbbK+skOza6hqxMjLh/LD1x7xAIKAr8Q/X69jCHsqKoFBudYV3w==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.code-snippet@4.2.6':
     resolution: {integrity: sha512-2t4wpds0dOySeUTVGv+t7/8b9Cdq5R3VkzmehhZcHGWCiRo6W+hC7dgw/5CY71FmdnxPgZudmoJiHvKZ43W4rQ==}
@@ -31818,8 +31818,8 @@ packages:
       '@types/react': ^19.0.0
       '@types/react-dom': ^19.0.0
       '@types/react-syntax-highlighter': ^15.5.13
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.code-snippet@4.2.7':
     resolution: {integrity: sha512-YqpXahDoMwrTtwOxg/OEqpDk8LO30yq7COOTNHu/Zs77n7rGACyA79/7D8K1Iu4dQnoifCZhz37Ao+OmJGk6uA==}
@@ -31828,145 +31828,145 @@ packages:
       '@types/react': ^19.0.0
       '@types/react-dom': ^19.0.0
       '@types/react-syntax-highlighter': ^15.5.13
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.copied-message@4.1.6':
     resolution: {integrity: sha1-M5pctQny1uKI9T6rUQIR4Nv4iSE=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.copied-message@4.1.8':
     resolution: {integrity: sha512-pJUcMhiaAhtIjw9o80IEl+MtKLNoHU+K7OeVnmqFCCzFYUJuDHeSOXzFDLPDe0hpaTj1vV4KMHq/z2OEZqW2Lw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.copy-box@4.1.17':
     resolution: {integrity: sha512-nviCx28ZPYtYBQxXq1dDMQl5GQ0PtKi4ghn0ERnlF0Od3iJFJHi4oU6IzeoY9WGRDr5Ib3CScdy7NHei1n0HRQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.copy-box@4.1.20':
     resolution: {integrity: sha512-HuDeK7Q4KHEmS8EM9m4aCNb97s6qVtjFGoKTyRPwCYrP5867sKGz3XCPceg05YqjP2yyroXImjW/vb8RGSMGlw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.heading@4.1.1':
     resolution: {integrity: sha512-VmHd/0lSMKfUuGllXbCnqZehQ0pcTgio8q9mcbsPs9S36bZW4w5BS9oywVSo47dzLOOV3S/C1gUIdy6P468miw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.heading@4.1.8':
     resolution: {integrity: sha512-35h5VOs6LB/6Abfdz9z9mvQ4MofG4eNOl1vHaOzSMzR12CCw3dU/K+yJG5WxG2JzCz8ubBnYUESLFx1f89nDeg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.highlighted-text@4.1.1':
     resolution: {integrity: sha512-lYt7PwLDWG49/PSgDOQmRzI0oS9GjGageLFdxxLBS29YRBRGhopphOxGnRtBONCxH67ZxLblkzduu7gRl5fvjg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.image@4.0.4':
     resolution: {integrity: sha512-ezh4lWoYiREzL1K77M/N2kExnsy6GbFdzGU0B0xA41GNBruYhgTK9Oq264b8tNb4y/4eSaQKfgSynr+EAep3wQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.inline-code@0.1.1':
     resolution: {integrity: sha512-HVTX7QiTyeY4lEiFFEf2oyjTbTpkao4FxaD8RQXt/k4dhdxVVyP2Z/WpYWhEpdssMYzEdVHR5VMFvrcby/4RjQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.inline-code@0.1.7':
     resolution: {integrity: sha512-2nQhyEwVpC1irAWMr9CEge2CFEk8SYROxOPdIhr61YzC+z1mbjSpjuzXg9WQrrprZaFJPuOd79wyYfq+sW0ziQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.italic@4.0.9':
     resolution: {integrity: sha512-Or+8hnpriAiMbP0bZ6NfJlaqQzoZEC7XP2KMql5N9dKrq7cyEbh6XuY0kGHGMwKpT2Um4ovsBucqbEL67E2b2A==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.label-list@4.0.10':
     resolution: {integrity: sha512-86gsN4Bt/7WXcrngRrDE0ahaJ0InyVwivNhyCeQe0RsbpxrvMXx8CKx7mvnxKtb8QUpLhWWaugxbUMjFyQR8hw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.label@4.0.9':
     resolution: {integrity: sha512-/myWTTw3RmbHuMcVtWK//nDkiGLZZZhRgdQB8pcHC5YSmA/zYNL+DR3dOf8apvOBOgRxRSxvktBzO25h+WuTXg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.linked-heading@4.1.10':
     resolution: {integrity: sha512-thxwl51Y/xzWLTe64nRADC3YY13Nb29XBnvvkB1TZ3ncYeOPdCEwwV2exS5Qgv5b4DZueWDOQlrQJ9dHuhoabw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.ol@4.1.7':
     resolution: {integrity: sha512-XoozbsYB26uoaM8Cnw4m3fUDnovOwYseT8zX7IHr/SRbeDj7hiPkzpzA5CVy5SSyJlWZ1jQ/UUWdRaUbOt9MOw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.paragraph@4.1.1':
     resolution: {integrity: sha512-6SGnp4qO/AOG+sETJ/uStgFt6UY5s3E/55nX7RO7BIJEEVSi+kGU3xze2z10ruK/hKXJ6//JLwP7t5Sld8zj7g==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.paragraph@4.1.8':
     resolution: {integrity: sha512-TgJhHpcrWsqkdyQMNPszL+42w3Gp1STtyoSk9rdBNYKsCBmDukdGx2d7d9ruPe57nVcnVXSoLstbAdEegOq96g==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.property-table@4.1.14':
     resolution: {integrity: sha512-PghOa+FiBpAG4F2oGlBlzBEMoNBe9WOIqlp4L+kjnTHm0JR6T1tO55sD0BC+catidMMnbtYQV8LVPtEAD8XGMA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.section@4.1.7':
     resolution: {integrity: sha512-RwWkqMwC+GmPANaUsCpRPaGffml/WUgN/Nc7ztsf6u0SBi5aedezdJjKWZ9TyH1l5COtgqkl+aVMKhgmX1PWFQ==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.separator@4.1.1':
     resolution: {integrity: sha512-ItYHPk2tfpOCb8GvNTBzLCOWD3hXRQrnG1ZhKnvcKkBqRb351+MLWQy0vVo971pFIgI4ei6DV3fM62eJ8/oxXA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.separator@4.1.7':
     resolution: {integrity: sha512-bJQby0KjoiZn6rtpeDV41+ONgKfS377hIRv7NDYQGAQEVruuu89fUjCr+2hY7AKxibEvN/L7z+Z/6UiY+8gwDg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.sub-title@4.1.1':
     resolution: {integrity: sha512-kY3gW8069pk9dg3N6HUKXJ+QffI+TrSpqrI7jPUDOO4TndRreZnIdwDsoc5dN+4uhBxocq0kmFTM4qPHlCTsBg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/documenter.ui.sup@4.0.9':
     resolution: {integrity: sha512-fJzvJ4MturVUdo9kCPJujRznuOU/xUyfjzshrmlK01LPwM0Kgp6ed5MmNjZSr6EPXsCBdzwA/C3UEXsooYJSDw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table-column@4.0.4':
     resolution: {integrity: sha512-LoTPyZlkCeWKMlnf8uypwNMysZGlkXBn2uKDsy/SOar1ZAfmPrxJepMuSRmgRXZDK1/KGuDxzD8YtYtzWL7+uA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table-heading-column@4.0.8':
     resolution: {integrity: sha512-fTks9LHiI9/IEh2+qkWVENcIUWKU6kb73Xqy5BIXO7IdPniJoSHnIzrorbsFYuxcYOGmJDmHyp/t/Cs1873Vzw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table-heading-row@4.0.11':
     resolution: {integrity: sha512-hhj3lndgE69sFxUIGVx2dJ4oyLC+828fR1/mCpduB9ZqdcKKDSQZ1RDITC7M+FQ13L3NWXBHsidaRlPFg7IuXg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table-row@4.1.17':
     resolution: {integrity: sha512-b5eopHwUeYNSs+9msJ8taMYwNTQAp6QwJEH7dmauDqjE7HXCg9WPu0NOaJPq2P+XKGWdWYVaUda3behPQSeQVw==}
@@ -31980,27 +31980,27 @@ packages:
   '@teambit/documenter.ui.table.base-table@4.1.7':
     resolution: {integrity: sha512-9UvxVRVbB3bIh1SnFQOXHD1aakBi253qpUAzE8zU7j8c+kkxiG9p/83ZoUMunKgz3u6Oz2mgnFLZr2vVrbUBMA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table.td@4.1.7':
     resolution: {integrity: sha512-eIqnHewPSO6gxDnGyGnE9rZwIXJXAO/NpRsHCIq7EEhI5uZCNP47i/hxY8bbTcY2OlktLYu9bQQe/x/VD9L+Iw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table.tr@4.1.7':
     resolution: {integrity: sha512-KTeUJxSHucTO3wJfOFyL/hF/JvhvdnBlyQnJYfJLiutlxMm5cWkB8GX0qMsCdIai+FGdAGFAsoPGAGbD76ocww==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.table@4.1.13':
     resolution: {integrity: sha512-O7vvlJgojTHJw5gGcfxMowachw2qtCEMGF6h7dVlr9okwD3Yi7zQQK8pC/2E+daXWBAlT6NWWSDm49ORYlgqIA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/documenter.ui.ul@4.1.7':
     resolution: {integrity: sha512-xsDbjjgd3enT96sCtB+SwbFsWYu+6kAVRcwn0F8Dc6VO/YiXHeYe7MivXXFdLPGbZtjZk8WifxojIOh9jutkmw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/eject@file:scopes/workspace/eject':
     resolution: {directory: scopes/workspace/eject, type: directory}
@@ -32042,82 +32042,82 @@ packages:
   '@teambit/evangelist.css-components.fade-in-out@1.0.1':
     resolution: {integrity: sha512-oi5xKYxUqVUXP3Ae6eZS2LSaVe9sthO4nA3f95SnFnJ8O5HAX4O/xGi4WCYoxNPDo1muzp5/mfJkdmyRiILLRA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.elements.button@1.0.6':
     resolution: {integrity: sha1-pufrVcdf/buVEQzjewcFJrA3fr0=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.elements.icon@1.0.2':
     resolution: {integrity: sha512-OoqGwKyhQDETfLYTebBOGUeISdix6eyj9cT3iQoVMtZlcIGOJlQqccDsFbjnhOUMFoI9IbtqTaGL7ymCGbA8rw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.elements.icon@1.0.5':
     resolution: {integrity: sha1-abaBfCKbp8JEu8J7j9OB5kvyo5s=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.elements.x-button@1.0.7':
     resolution: {integrity: sha1-Pg4jdfe9Ekb0NdS/IuisL7WnH2I=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.input.checkbox.indicator@1.1.0':
     resolution: {integrity: sha512-8RBhZwlO8FKcY8zXD1yW6yuCppq9pBq8V48+9NomXQWy4Cjs5twoOxpCUlh6v5kiPtouj0zXAiqGUlk6HERcEw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.input.checkbox.label@1.1.0':
     resolution: {integrity: sha512-RPcu+a8i0v5cwj+ftM/tUizOjDKDmBpaH/8lji7RkSJbSpNv6PPaR+P0z79wrtMSGKnlLbrigmefd/ognKvYlg==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.surfaces.dropdown@1.0.3':
     resolution: {integrity: sha1-CrjAWtN0TTj8DkhIJgDEa6e5Euk=}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/evangelist.surfaces.tooltip@1.0.1':
     resolution: {integrity: sha512-tHsYDm7xB2FAlPeHonfAHzFgTtY5ij7ldNZaHMpw87Ecn28J2vtmmCCpfI4/9q/aZiFa6NTtDFsqFEkRUjr3yA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.plugins.env-plugin@0.0.13':
     resolution: {integrity: sha1-C1OuYM2sDr31NrxpBce2W8bIQgI=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/explorer.plugins.preview-plugin@0.0.9':
     resolution: {integrity: sha1-ZIn30mCzb51Upzs9EKsOpS5QaCk=}
     peerDependencies:
       '@testing-library/react': 12.1.3
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.ui.command-bar@2.0.19':
     resolution: {integrity: sha512-v1QWbJhkF9TTQEEwrxHkKs/hziX1eMb/cu4Cjg3Au53+TKwCrNuSDQ83WdKiESwNzq1onA/farxzwzc1T4ApzA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/explorer.ui.component-card-grid@0.0.15':
     resolution: {integrity: sha1-nw+ae8xtNXYeGHCfeGh/7kjMHpc=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/explorer.ui.component-card-grid@0.0.34':
     resolution: {integrity: sha512-kWl0xAnp2gIk3I6yjmPRp6Rnk4yjSEwzBR7zOutwqWeGNFP7YbjIDag1igkd/RKwHySy7/o5LGXUO+zypA1WfA==}
@@ -32134,7 +32134,7 @@ packages:
   '@teambit/explorer.ui.component-card@0.0.14':
     resolution: {integrity: sha1-NXxynFuK+QaIgLiPjuVV9PpH1uY=}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/explorer.ui.component-card@0.0.47':
     resolution: {integrity: sha512-jB1KStLdnE9mwDYzxNckhLs9erkP4ht5zsF46WAmy6qCRHmS3g1k1uFJD5/Lzrl7typYQwd6wG/sbWg3qkSItA==}
@@ -32167,27 +32167,27 @@ packages:
     resolution: {integrity: sha1-VRRMW1hKZbRNl9DSh23pvZh06t4=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.ui.gallery.component-card-group@1.96.7':
     resolution: {integrity: sha512-yYFHtxypWcTO9LYBt5dYG3WJuxow9Yz/F2VpeGvlQTxnriZOe7bQCgpU+Gqdg/hQS57YfbQSrzaqzdoHSTUMnQ==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/explorer.ui.gallery.component-card@0.0.514':
     resolution: {integrity: sha512-oupZ3ty+yWwQlaQMiQyi2NGHwhMEXckQKV1RMhYcBgk81r/Lg/CSDQl2yINJM+mN1wi437SL2/HBn3llxkPa2A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.ui.gallery.component-grid@0.0.0-b73e73aa7b968a4a6b0d24ad1c052a888ffb62a7':
     resolution: {integrity: sha512-rLNnuqb94r2T5Jo/j8ttRT06MdMioQZ929C8C/Oq/+fkMe5D1Oltevfo2jWa2aA3DfcUEFdfn0XX4xajcFHtYA==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.ui.gallery.component-grid@0.0.484':
     resolution: {integrity: sha1-1JJr4vIMX4zfPor98vVev8V5g/c=}
@@ -32200,15 +32200,15 @@ packages:
     resolution: {integrity: sha1-G7vGhAafW+HEcBuKFaOCCqv2Rrk=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/explorer.ui.gallery.component-grid@0.0.496':
     resolution: {integrity: sha1-Ui9I65n8fuNEc04KK4yjtW24rAk=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/export@file:scopes/scope/export':
     resolution: {directory: scopes/scope/export, type: directory}
@@ -32289,22 +32289,22 @@ packages:
     resolution: {integrity: sha1-FUGp8ZjK399H63okAGKoLjBGtIE=}
     peerDependencies:
       graphql: ^14.0.0 || ^15.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/graphql.hooks.use-query@0.0.1':
     resolution: {integrity: sha1-SrTB4E64Ycrvmb/n+SgPPNIdYN8=}
     peerDependencies:
       '@apollo/client': 3.3.7
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/graphql.hooks.use-query@0.0.7':
     resolution: {integrity: sha1-OIQYQIPSBBqKXo2ZLc9bzu4P904=}
     peerDependencies:
       '@apollo/client': 3.3.7
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/graphql@file:scopes/harmony/graphql':
     resolution: {directory: scopes/harmony/graphql, type: directory}
@@ -32431,7 +32431,7 @@ packages:
   '@teambit/html.modules.inject-html-element@0.0.5':
     resolution: {integrity: sha512-b9iSQib0A+r2+TAtsmKIaE3x5zjRkGsPB9d2rOTNHnZdstrxdMj3FfGIe4uTNp9pAuDSKx6BXjhb94QxqHXmBg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/html.modules.inject-html-element@0.0.6':
     resolution: {integrity: sha512-dcWUttlmQz8LFuioKk7NbQtpMm6safFYcSUdRW9mkhcT3wSI15WMvlse54/eTvCSo1nySTy25kml1kXBs6uhUw==}
@@ -32501,8 +32501,8 @@ packages:
     peerDependencies:
       '@apollo/client': ^3.6.0
       '@teambit/base-react.navigation.link': 2.0.33
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.hooks.use-lanes@0.0.292':
     resolution: {integrity: sha512-bG2+MB7wZvOZg3BEs+IJRFuXvpCXek+6N7JR0akoVQTKzyGoo7NrpVuEv07CzGD0Lgsy6xAZCGNT23IQryaOrQ==}
@@ -32510,8 +32510,8 @@ packages:
     peerDependencies:
       '@apollo/client': ^3.6.0
       '@teambit/base-react.navigation.link': 2.0.33
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.hooks.use-lanes@file:components/hooks/use-lanes':
     resolution: {directory: components/hooks/use-lanes, type: directory}
@@ -32546,8 +32546,8 @@ packages:
     resolution: {integrity: sha512-k7IR1g9jizVxdxofSeKxvyUnpLNivw6VMKf8c6BrMlWJAtt5giaO/jsothAYwiJ5NTfOwDMFlu3XHepeGssxJQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.compare.lane-compare@file:components/ui/compare/lane-compare':
     resolution: {directory: components/ui/compare/lane-compare, type: directory}
@@ -32559,15 +32559,15 @@ packages:
     resolution: {integrity: sha512-i/ZDfBZfxmCdpa8wuvTTlKaJzXc47D3vzo4W4YNQTqrjIovhartAqhUAtO1oh6TRALaLh04kFH05wSqfIvjXww==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.inputs.lane-selector@0.0.289':
     resolution: {integrity: sha512-Sf9VGR2d56kjXejYmgI3ramJsw92WNYi7IAUWQF1Zi+zXh/k2HUeHzLhNvK00qREHV2mOwwjxmpEbY+baL7S/g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/lanes.ui.inputs.lane-selector@file:components/ui/inputs/lane-selector_1':
@@ -32580,8 +32580,8 @@ packages:
     resolution: {integrity: sha512-TT/HTYLAYRIDqm9ZVH7Z5h419p331AuGs6GkZYe+STXX0R7O0Z16BovlTpgiFX5B8HmFt4DFFRolGiYcwQOGDQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.lane-overview@file:components/ui/lane-overview':
     resolution: {directory: components/ui/lane-overview, type: directory}
@@ -32592,30 +32592,30 @@ packages:
     resolution: {integrity: sha512-GZVyvpbmtCvV9EEE13S6mzTpEdr6c8et2V8SIKXW6+1znvvj2p4eLy9rirj/qSZvcw1sdIpV5bnscxyPZxGS9g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/lanes.ui.menus.use-lanes-menu@0.0.299':
     resolution: {integrity: sha512-IYHVuJLbGxlWL+WEnjQBysPwsQJsJk6N3G46lhR7xX6jenb4lqVVWLsEGx2GKj48QvwBKTW7CyGsS1SiGZt4fg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.models.lanes-model@0.0.229':
     resolution: {integrity: sha512-tnVjByO+BZ406LFAxbfZ1pgA7zEmMutxpbzMbwOGhMCluBHCYe52nPr8CmSVze1uhs1Z9IItuwazQpJ1l+rk6g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.models.lanes-model@0.0.232':
     resolution: {integrity: sha512-GBY1AIa4Qp0ml11COzoB9DNCh2NzDVqNzIltu5BNpnAN1hPhzsfcEgTEoG83NwwRZZbpHvxAK/Ci/E7MRteaXA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/lanes.ui.models.lanes-model@file:components/ui/models/lanes-model':
     resolution: {directory: components/ui/models/lanes-model, type: directory}
@@ -32624,7 +32624,7 @@ packages:
     resolution: {integrity: sha512-cshzWfg6j0m1KSb26eX4ccAQRGJt00DsClImLy1ByzN7Z2XlAl6JDi8KhxMqyekfbdgFMSmPphZT9B8bRhPI1g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/lanes@file:scopes/lanes/lanes':
     resolution: {directory: scopes/lanes/lanes, type: directory}
@@ -32829,34 +32829,34 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/mdx.ui.docs.snippet@0.0.513':
     resolution: {integrity: sha512-pkBdZa6t0fu1XSjjjFB1rqhtRpzBWOi3welcOZvk0ozJ9SSNJe/RyLJ+bEOEtUsW4HXn8vWxvCXplHb6dprTyg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@teambit/mdx.ui.mdx-scope-context': ^1.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/mdx.ui.mdx-layout@1.0.14':
     resolution: {integrity: sha512-ZHL55bxYvMSdBVn8NrCHQFhLWK92kGBzLwj/bhZHdFOjx+BO0HyZKezdpo+bmgG1LyY6HWhnRKh7FU/9UprwyQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/mdx.ui.mdx-scope-context@1.0.0':
     resolution: {integrity: sha512-0iaAXiMh0kzHEi6ufS6qman7QrB+J+6PwpCibAtzbjXaH8FHUX7v6r+eV7BFt8zrtTEiUOFz7g1hax5ZOmUKRw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/mdx.ui.mdx-scope-context@1.0.7':
     resolution: {integrity: sha512-I1Wzrln6aepdLNn0+zu+itDs9wHS+n+zbB1uNI+fSEOGIPPGuQIlUwu0NGPQX0s/TzpykMq/r+aIkVQ79I5cNw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/mdx.ui.mdx-scope-context@1.1.1':
     resolution: {integrity: sha512-ZjodxOEVoOGf0fMNrAN5d0NiZtsRwrEpSaT7HCv2Uep8nJnVaqzjtijPJzoGTgDHhCwbN78089z6l8fUgcAp4w==}
@@ -32962,7 +32962,7 @@ packages:
   '@teambit/people.user-descriptor@0.0.0-b4449409a56964c68ecd99bb9d7bdedd29b9be0b':
     resolution: {integrity: sha512-K/M/SH0Qke5CDjPjlmKVTA2SYX/+bGF1Y54Q6moEtwa2FUEnesG1Vp7gesx0tob8eo0DOvuhFUFujShsbhjZEg==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/pipelines.aspect-docs.builder@file:scopes/pipelines/aspect-docs/builder':
     resolution: {directory: scopes/pipelines/aspect-docs/builder, type: directory}
@@ -32991,7 +32991,7 @@ packages:
   '@teambit/pkg.content.packages-overview@1.96.9':
     resolution: {integrity: sha512-Hrai40VF4o4KVTR/Vco9NcSQVvi7kKsbgaXuECr9zlFFH/Eiqq8JE1bPMQvzChmcZHbeykv1COE0e2xgUnAt7A==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/pkg.entities.registry@0.0.3':
     resolution: {integrity: sha512-GPP+Ki/y6D0X4cD0dRiCZPAdBfgBEDjmjK5aMeYJN2pqNYX15prbbCtOeoDwIxvksthA6IZLxJXF9sYgtS9fXg==}
@@ -33061,8 +33061,8 @@ packages:
     resolution: {integrity: sha512-m6pD06cfyZ0fQ9UVxmus83lWCxUIe/NdsAFKhbd8ATyXajppNHEZFY/ZN12bDBkUfFN7cRLV3KqK+WsFKaJCVA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/preview.ui.component-preview@file:scopes/preview/ui/component-preview':
     resolution: {directory: scopes/preview/ui/component-preview, type: directory}
@@ -33201,14 +33201,14 @@ packages:
   '@teambit/react.rendering.ssr@1.0.2':
     resolution: {integrity: sha512-enLbLjRJ5H3wicrPhToRq3G5PzsFY0TMewIDoyFySLOcsbiZMAIZ6ljzNFZPFIncMjfE+jkrrK+yLHxVZaMcxw==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/react.rendering.ssr@1.0.3':
     resolution: {integrity: sha512-qhLKUgN8Hht7/5oZGALVPZoSVSUbDwmmIwOKVChQTmPm9PzsJlP4TfcsKD5kjiLk4qYfCWO0bXt5RsUm01G7wQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/react.rendering.ssr@1.0.5':
     resolution: {integrity: sha512-xJtM2Xs4J3c8bnfj8nrWmw65khfxgfrRScK/3bpIb2fkcEQYnPj+8BTTZeoc8uxj+6aBmwwh0gKtpsVoBy/BTA==}
@@ -33274,8 +33274,8 @@ packages:
     resolution: {integrity: sha512-9jDDRivRavutCePgQZOnZBzT6cluwzTh9rSpIknmIxDoUrjK5Yz33Ck4aP0/q9O+w3Fi4LFmDCV0vVtxQ4Ec/A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/react.ui.error-fallback@file:scopes/react/ui/error-fallback':
     resolution: {directory: scopes/react/ui/error-fallback, type: directory}
@@ -33303,8 +33303,8 @@ packages:
     resolution: {integrity: sha512-aTCsPSGKMOr87IV2BOT4JjGyCyoQqdFlm6VF3W9G6hGeVPRw/NVJnCkomNGU4tn14qtSxack7wPqz1HyTgkmJQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/react.ui.highlighter.component-metadata.bit-component-meta@0.0.45':
     resolution: {integrity: sha512-jDFUgPzsM4PGLmsTzzE+nZu2g6YDLehGJ3UDVfoUhUsi1M2msfINiP38EbGeRbKeQWcTQ6JgMsHK5eBtMeXTfw==}
@@ -33422,7 +33422,7 @@ packages:
   '@teambit/scope.content.scope-overview@1.96.8':
     resolution: {integrity: sha512-MNQTIOQZKETdjdplqs56AZnKobvnLlIZB3ZTrDP1+SnBrHzyXHBG+dN0j8+wRK+5wqZhJv2LWl3sbiQLSjua6g==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/scope.models.scope-model@0.0.521':
     resolution: {integrity: sha512-q1Je0y1lVJCkbACbatUEQxoCZ7m+uWstc58M2rg1d9YLGogBGvDlZzdoLCAqdmcGJkJMF7Hchwk5LdjTr9eiuw==}
@@ -33463,8 +33463,8 @@ packages:
     resolution: {integrity: sha512-9GC8g7xBSz9VwgBQn0GGo4H8Z+nh9nKVgHnGICksRNl9eqd5COXrkXi+s0WNJeapd6jpGWeAvC11S6xi8ndXlg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope.ui.hooks.scope-context@file:components/ui/hooks/scope-context':
     resolution: {directory: components/ui/hooks/scope-context, type: directory}
@@ -33476,49 +33476,49 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope.ui.scope-details@0.0.526':
     resolution: {integrity: sha512-amMUj0xXVyKrYFpJj9hfyMIrCxOtIrJuZucO8qWDA7XWfGI3zV9bb/zzbiCBXSbrx0CcwIh70zinfZYyDN1eSg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope.ui.scope-icon@0.0.100':
     resolution: {integrity: sha512-MDvNxUxrCRkODfAS4Y1z5lT1TRUFvIjYZjGoNgANxZ6+P9OdxWZA32ELbIZNLxkTFztLZFl7btWM9p1Je09BWA==}
     peerDependencies:
       '@testing-library/react': ^12.0.0
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/scope.ui.scope-icon@0.0.91':
     resolution: {integrity: sha512-Wj9RXYKvXaY271gAL6Ad1/nJ/p+LV+Y22WU57NSYBmSfsoDJsm8I6LEgxi1YFB2M0TFIrwylymXI5rV/ZqKKYA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope.ui.scope-icon@0.0.99':
     resolution: {integrity: sha512-gA1EGhzavI/cnZmfgbAy7CNluWvWUHzT4/QsKczqfeU7+baIzvhywUUSTC5F39M27VLo6keujgLLvFX0JOdGJg==}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/scope.ui.scope-labels@0.0.505':
     resolution: {integrity: sha512-Rcwj/Cn4ineVZ0cIPJU00rDeBBFIqeQc3lymKc8bxc2xetIH/jUj2VCz5IfYSCxk3CJjF07ozhXpxj01TmROTQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope.ui.scope-title@0.0.515':
     resolution: {integrity: sha512-VCEdPiyF2WaLF6BG+ZhUlHUAg9wRITJL2jTNgSZvifHoc4FMaR9RHMCsm8WeyPKX7S3jDHlgg3SyHLMPRXhe/g==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/scope@file:scopes/scope/scope':
     resolution: {directory: scopes/scope/scope, type: directory}
@@ -33898,8 +33898,8 @@ packages:
   '@teambit/ui-foundation.ui.buttons.collapser@0.0.232':
     resolution: {integrity: sha512-E4nkgyw2/C7wVB//thftHbuuCznfljO2GVgw8fvINLGArJbpVIzx7fqX0KWlDaCZAwYLLyO7LOjtk/TBg1a3qQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.buttons.collapser@file:components/ui/buttons/collapser':
     resolution: {directory: components/ui/buttons/collapser, type: directory}
@@ -33917,43 +33917,43 @@ packages:
     resolution: {integrity: sha1-q5rrOHpQsr+mATrJu4oRiyU2M2E=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.constants.z-indexes@0.0.504':
     resolution: {integrity: sha512-EDxzZL0F3WDs0PnGOwRWMq4X5JL4naNS4OCnBfkEKIEwtTDmuKk9CS7HJmy+i5aHSt3OiuvF5XJh1oEQIoe/HA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.corner@0.0.520':
     resolution: {integrity: sha512-J2wTDJgGo0r6+ScIeCDlk5mRJma3jhmVLZ4LB9LYNXDTwwUiUGm8QMRVInUiQoLJWQxWiq7OcdOsdOhweClE5A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/ui-foundation.ui.empty-component-gallery@0.0.512':
     resolution: {integrity: sha512-9v3yk1W4lR/g0g8KdFeqVhfxyu4E+4COgBDtWv46yROP+UK/7+0OWV7qRDrrD6JIY55FBY+4pvrXx6k5jRL4zA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/ui-foundation.ui.full-loader@0.0.500':
     resolution: {integrity: sha512-hb2aXhBRrsM5Z1rThY1u5zSBltHtXMIcNG0y5rbDj5AiDw+MXC6e3zmG0P5T5pR/UlAuuc9voXXR5DEIY+teOw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.get-icon-from-file-name@0.0.500':
     resolution: {integrity: sha512-JKAHn8vNlcW3nnfoATd4IX564BTF0w+kcRijIU4nWySgqk90a9+K9720QB5p6CPSjojwIP4fYReat9KZFzOsyw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.global-loader@0.0.474':
     resolution: {integrity: sha1-7X0x1qLPQV7ySEUh5Rs1iXt+AX4=}
@@ -33966,15 +33966,15 @@ packages:
     resolution: {integrity: sha1-5fU/29iOW7vvZBaoyaRiSUCyl2I=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.global-loader@0.0.502':
     resolution: {integrity: sha512-R/C7CsIxldSFMaY3M1kGXjm/HL9180b2YH9WUqLE76d2P7fIsN9yi0taH2d4O8ZlRz0oZkaAodm0WFe2MO8Urg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-bulk-paged-query@file:components/ui/hooks/use-bulk-paged-query':
     resolution: {directory: components/ui/hooks/use-bulk-paged-query, type: directory}
@@ -33989,24 +33989,24 @@ packages:
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-data-query@0.0.505':
     resolution: {integrity: sha512-8iIDb/p7zEsPoDazwsVLeCnL92LfvLQQ3qNwc2hwGTH3ZCT1TifeEzbdXoGVkPapzSIF2xBzfXdj9ZE6MsL07A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-data-query@0.0.506':
     resolution: {integrity: sha512-IrZUyXOS1JGvj0XqhQdFbMjUKFcXh9G/01vhqXSUz2FmtOnpor/oncnxf7rCagnxcwEjDHN+E54X7e0H3ziE5A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@apollo/client': ^3.6.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-data-query@file:components/ui/hooks/use-data-query':
     resolution: {directory: components/ui/hooks/use-data-query, type: directory}
@@ -34018,142 +34018,142 @@ packages:
     resolution: {integrity: sha512-us+GilkK9cAySNcpkgbk7/f/RwXNnMCzjQa3tXcTVX+XM2fo7KkcIJnrnQge55RMevDl8OyLmtcHKS7pXte7Vg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-is-mobile@0.0.199':
     resolution: {integrity: sha512-HDIGnRrEBhn6lW6+MF6favvypLL/BwElsGN34N4cwqtnXfeQkYfwqpmd6gm/pU9/VH/Qg35u027YEZpFjMxtHQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-is-mobile@0.0.200':
     resolution: {integrity: sha512-iMfWlF1qRxxQn+28Iy/orYOCjI24jNiaAL4bgfgwoZVQ/Y2MKu59TjAzN9h2+06b8ydvllLvUuS8Z7I3D3HGrA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-user-agent@0.0.199':
     resolution: {integrity: sha512-sVVwvbTx2YPXB6ocMs3r73JRR8yWxQCkLu27tWOPXLm4k91GcezGGncNmK3rCKsmKD7F/+Fwsa8ZjsqwMqK3Mw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.hooks.use-user-agent@0.0.200':
     resolution: {integrity: sha512-leQOaCvlaKrDHTkTDmC2nL04BuEsSFyLHVkd9sHtQG6AE9h+hl1b5JiRmml5e7rGvjHRqYCPg3cFO9RBHcFD+Q==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.is-browser@0.0.500':
     resolution: {integrity: sha512-fCsxea3RCCZ549k3qjPL3twuBDwE8vJejurgsB6SNA4hpMToBMrYtNzQWwhLwPS5B+B21XtVPELeupYXNI8d4A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.keycap@0.0.500':
     resolution: {integrity: sha512-QTK5/wWd4qLnrpGyKNkiPFcq4/DKuzUCRi8oilwHtFW4SNl29vrDGyvmO9pDCHEGUyS+4FX4SyPxv5KUadFABA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.main-dropdown@0.0.502':
     resolution: {integrity: sha512-inbiDKpvIC0i4urwTHW3ySqvgWcWlWIdmKgHCuwCy2KPhnybTe7HsVvC0MtFkzLkzrjjiRczf7pyL0dKgdcASg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.main-dropdown@0.0.505':
     resolution: {integrity: sha512-oDFISEavNbybEy0t6THHpKCx6Lh+sKsUT0/3lzHQ33ds7Oosx88Re8GovGQdbDOpwBvml+nIRTItMCbet7olSw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.menu-widget-icon@0.0.502':
     resolution: {integrity: sha512-7DNg/NHvffeRTvHvgJVcYEUt3ayYu/OtpQgFwbOAnL5tPtSWJcZZagcW1t4nZfjXrKCxNDV3X/RDXQgwrB85yQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.menu@0.0.502':
     resolution: {integrity: sha512-ymJzpqmhsCQ9kMNz3nsGyd2DXB9ml3XipbXyHqj8E/HqryQJS/9FO4ci4XIi2G8wuY0JX//dJUkZtQSa/rOJjg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.menu@0.0.503':
     resolution: {integrity: sha512-IMOK5jrh53g8JiVnzx4Jg37+mhqXOHnzZ2qD46SW/u3EckNf7NY/x6OrxdZgWu5AB/m+kHWIIsoHjMLn8RQAHQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.navigation.react-router-adapter@6.1.3':
     resolution: {integrity: sha512-QijJEBlcb1vly3BHTxuK653kAKDYc006PQFsbZet5cT9CphJSIvtCkf3WJv9+fjJfOuyhptMUEgccWX+BmuG1w==}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/ui-foundation.ui.notifications.notification-center@0.0.523':
     resolution: {integrity: sha512-LoY3iy6rDpO6CON6khS1N750h3BRVXGOaSOZvEs7SIlh5IzNNK4Or+FqO0W2cPmVf/XxlVik/bAgYoSyGHk4sA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.notifications.notification-context@0.0.496':
     resolution: {integrity: sha1-x23R91AzUscSV2WS2yZC2LY8CHE=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.notifications.notification-context@0.0.501':
     resolution: {integrity: sha512-c3oVcEAxFB5EXN8hENkyDBQGfP+jIHpSkvUhQWIV9CO+E7pJSF3wRkcohjHnN0NV+LqwrXx/d7SbydfgL72FEg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.notifications.notification@0.0.515':
     resolution: {integrity: sha512-TG0dXzRUQaOr6vYGZ4rDqhdZitPLWBQwnAiOnoq7eCmJNO3spFZIPR/btEh4Uk+veDJWtb6V0iuxeXDciEUZrg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.notifications.store@0.0.495':
     resolution: {integrity: sha1-SciOZ58oyKDy8q/0nvQ4OpvuPz8=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.notifications.store@0.0.500':
     resolution: {integrity: sha512-1nlZIj1wKPFYm0XW/dByDERKs9oLUBxlVj458UUkTalYIjH3q8h9Itg6s9zzMhTDAYXxNmnAwKjYHdPXLmAqcw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.pages.preview-not-found@0.0.85':
     resolution: {integrity: sha512-EvBsB+Ww5YJz8ELfJdXLQOchFQkKaer4dVr+ASLNM4hsr2d+C8xd7UOtdOcl725Byq1KBkn98hsPfEVSK/vEow==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.pages.preview-not-found@file:components/ui/pages/preview-not-found':
     resolution: {directory: components/ui/pages/preview-not-found, type: directory}
@@ -34164,8 +34164,8 @@ packages:
     resolution: {integrity: sha512-PmzXtdjulbH19Fd8MJYZKQLvZhbex3EJaGk3PkjJQexCqsKu51HvXbsEdnE3xYEOnnlg3+JE489yMprH3ayFwA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.pages.static-error@file:components/ui/pages/static-error':
     resolution: {directory: components/ui/pages/static-error, type: directory}
@@ -34177,7 +34177,7 @@ packages:
     resolution: {integrity: sha512-bGaGXYKUp4GTGSrk0Cgxin6ed7uWlDKkgSJpdLzRjuscqUadPB65hhZUZmgIb8xhoR/VGBYWllz0aPBsBd5/4A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
       react-router-dom: ^6.30.1
 
   '@teambit/ui-foundation.ui.react-router.slot-router@file:components/ui/react-router/slot-router':
@@ -34195,15 +34195,15 @@ packages:
     resolution: {integrity: sha1-wLxfPsjKW+2sB5juwlbAA60Oirk=}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.rendering.html@0.0.95':
     resolution: {integrity: sha512-gmiGqXXRtA9rA3VES2fH+Gbx1Oxb+owJMsn9HbdJaez7DpvGqfZBUWNpIAAkKsotNdSyn6akeXrsLQpK8Kr7Lg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.rendering.html@file:components/ui/rendering/html':
     resolution: {directory: components/ui/rendering/html, type: directory}
@@ -34221,111 +34221,111 @@ packages:
     resolution: {integrity: sha512-1aqS7jXidQBY9Kp/Mt2wcVaADIwK6rS0esHuca7xy8l6PTceDxm5Ufa3ERqbVRhF9LKInnVp3n08WuNsqclzFA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.drawer@0.0.512':
     resolution: {integrity: sha512-/2nvZ5YB38CY5tRcUHgzg0SKsQzBReEiAGgvz+bI/hKb2P6UeisBcWms8lgS70iJAka1Epwt4VaP/biNCADOTw==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.drawer@0.0.517':
     resolution: {integrity: sha512-ZP/tGVC5gR184lKUXinpR0e+AlAmwWSf6ZirT3pTCRzY98unlqJN6LMLaWIanEnd4EnVfgKoWZCzPYm0XA07iA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.drawer@1.0.0':
     resolution: {integrity: sha512-sidLSQc4RXjhjutSsjHq57LmUVgGa9Iu98LeCL7j6irkalPXWDQUJoq4j4lsL6iYp0trGi3QiKLVHHBJ4WV6OA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.file-tree@0.0.526':
     resolution: {integrity: sha512-ezN3a8gPPgcHHv0ujjors8tuiaA0k0PXTkRoJPogihQCD1TScaGhjFq2lPM3SIKZsXc9RTd/FaU5aILLWLU2Zg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.folder-tree-node@0.0.509':
     resolution: {integrity: sha512-OBYLdZ7dtO1qRJM9JOGffxpneGr00ZJsVL/28eAGQCK3hB1HRHDJCBTOsAAw7glabHD2V1HL3tf7QJTqs9rLyA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.folder-tree-node@0.0.510':
     resolution: {integrity: sha512-l+Jca5FQFxhtNkw+4FvsVDjz9rZk5gKVnp1Vfn6a8g52BnYD89ZZlTNug4fobechKn9Chygzsm0FwSnRpdCVwA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.tree.tree-node@0.0.517':
     resolution: {integrity: sha512-ZPIHpYysyjutbm5qUP3AyvOyaclGGhxDRPRvIZUOUjQ+63i6Takzz44m7t7DIQr8K2CTQEifpPSu9uWiJa26mg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.bit-info@0.0.135':
     resolution: {integrity: sha512-SYlO9e+uNqUwWfHxNa69otBEsQUcdUxKrcRQqnWQ0uwKBdBswMw98eHd4fQeenY5fp5MC8FjBc1VctP4GsTNqQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.bit-info@0.0.136':
     resolution: {integrity: sha512-yUT6TylcXwcXWEtNjx9J5WVjfoaB/K/FbHzbaha40L7NLpKHxLSoQnOJYamTsqaMYXXJRqzFmDmbyt2QNP7uWA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.bottom-link@0.0.119':
     resolution: {integrity: sha512-rKrbWqRcSEL5uIMqY9ytc1K9koWhLNXztqe0uTFY5crH97NLgXHfu6gHI1oDRA4vEPgPuJ8n9NxmtFroNMw+4Q==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.dropdown@0.0.151':
     resolution: {integrity: sha512-RIOCGmGXDi+KOpH2flNPyBiqH60GSTGRKrfGlRV6RBJ5r4nKrCzbQqvI0Mof+LD+NHssaVzT00pV8ZDFtVMobA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.menu@1.0.16':
     resolution: {integrity: sha512-xCqNCqln2eyAJeYxoHyijE4qiV9EiG7t5RS3f9RdRfgsiGLcAawbTYKIY81F99bTm1m0/8svLiM7hbE8gQXzbQ==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.scope-menu@0.0.147':
     resolution: {integrity: sha512-iODFfF1UfDkp5f4h/v2Px7r4ZlEkOycE3lPhN21ZXF7TF998Mof/NxJKc1GFBP5/Vul2bwx9qtiO/DNpJo8Hsg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.tab-content@0.0.122':
     resolution: {integrity: sha512-SBD8zaMua1o4kx0PXuMLhz4h6yf5Urmbh7cBm/wMVAKIKKawVU8/eoVDtCogpQsahGonve7+y+yLVS3JDNo2JA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.ui.use-box.tab@0.0.122':
     resolution: {integrity: sha512-Bhh/Cvj2+bEXH/jV/krLCgwc+sDOrozZEJCzkCpgQZdS3u06namE3vRabHGeoqEXHfyonkiKBQuGbrNRNJeyEA==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/ui-foundation.urls.compare-url@1.23.0':
     resolution: {integrity: sha1-7u6LJFiuBnbQPmwi791Dow7G95I=}
@@ -34483,12 +34483,12 @@ packages:
   '@teambit/workspace.content.variants@1.96.7':
     resolution: {integrity: sha512-5fCYIT8FLoVy2eq2mb89jx4kfjZufbv+G3EglAPHyWntldDC86okKaJTvqkCTPAwhHrGlbfOk1QDap2cKZa6qA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/workspace.content.workspace-overview@1.96.7':
     resolution: {integrity: sha512-UrG+I2T9xrTrTmeI2No08PjUw6EDsgSyHwouh5HRzg+JOnYD5UwogiOaE3t4CWzn5ZlbcPnEUwXNHqZQqKDkgA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   '@teambit/workspace.hooks.use-navigation-message-listener@file:components/hooks/use-navigation-message-listener':
     resolution: {directory: components/hooks/use-navigation-message-listener, type: directory}
@@ -34532,16 +34532,16 @@ packages:
     resolution: {integrity: sha512-OhrXzdybMr39lwlToX1nsha3d/PBj4BearS/Vx9PNnFgDqZw3DxiR54ZwVMrGAVZc2BVy0uRP5e5fLAdgQ3E1A==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/workspace.ui.load-preview@0.0.504':
     resolution: {integrity: sha512-EkUahnueqwKN3Mu3mHelGM+dwSPVtay/eM/9FBfMBa8bW79JSYr6Zzy3ltJLhYSWEycQ/UvyUvQka0G578YLZg==}
     engines: {node: '>=12.22.0'}
     peerDependencies:
       '@testing-library/react': ^12.1.5
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   '@teambit/workspace.ui.preserve-workspace-mode@file:components/ui/preserve-workspace-mode':
     resolution: {directory: components/ui/preserve-workspace-mode, type: directory}
@@ -34589,8 +34589,8 @@ packages:
     engines: {node: '>=12'}
     peerDependencies:
       '@types/react': ^19.0.0
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
       react-test-renderer: ^16.9.0 || ^17.0.0
     peerDependenciesMeta:
       '@types/react':
@@ -40828,7 +40828,7 @@ packages:
       esbuild: '*'
       html-minifier-terser: '*'
       lightningcss: '*'
-      postcss: '*'
+      postcss: 8.5.25
       uglify-js: '*'
       webpack: ^5.1.0
     peerDependenciesMeta:
@@ -42396,8 +42396,8 @@ packages:
   react-medium-image-zoom@4.3.5:
     resolution: {integrity: sha512-feYHG+8McStfQ+mvFJTlmD1GQaYWiVlMf/Rv1MSRcd6UBBj+X8yj5OySw/Xau5PYFPCms7FbpCkt6437iRW47w==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   react-refresh@0.10.0:
     resolution: {integrity: sha512-PgidR3wST3dDYKr6b4pJoqQFpPGNKDSCDx4cZoshjXipw3LzO7mG1My2pwEzz2JVkF+inx3xRpDeQLFQGH/hsQ==}
@@ -42427,8 +42427,8 @@ packages:
   react-select@5.7.0:
     resolution: {integrity: sha512-lJGiMxCa3cqnUr2Jjtg9YHsaytiZqeNOKeibv6WF5zbK/fPegZ1hg3y/9P1RZVLhqBTs0PfqQLKuAACednYGhQ==}
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   react-syntax-highlighter@15.6.6:
     resolution: {integrity: sha512-DgXrc+AZF47+HvAPEmn7Ua/1p10jNoVZVI/LoPiYdtY+OM+/nG5yefLHKJwdKqY1adMuHFbeyBaG9j64ML7vTw==}
@@ -42438,7 +42438,7 @@ packages:
   react-tabs@3.2.0:
     resolution: {integrity: sha512-q7oNapNRoYTQq8gDhApXwdBheuuN5qQ4YvUaQUAkb6OSSttJulBAvxJ0FS6W5uojvMxbbIZKu1f2I+GXISoLjw==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   react-test-renderer@19.2.7:
     resolution: {integrity: sha512-U4TyPDJ9MsC8rFimXuJum8w40aPc9kbOZYO8Pc2/4A884i8hwJsMNA/JNyuOc/f2/37wHvk7HjpVl1V4re7Dig==}
@@ -43854,7 +43854,7 @@ packages:
       esbuild: '*'
       html-minifier-terser: '*'
       lightningcss: '*'
-      postcss: '*'
+      postcss: 8.5.25
       uglify-js: '*'
       webpack: ^5.1.0
     peerDependenciesMeta:
@@ -44380,7 +44380,7 @@ packages:
   use-constant@1.1.1:
     resolution: {integrity: sha512-sy2ttlE4kuAnNbp2P6a5aTZiGYwsZojkqaGZ31yDDjIurteUS8GOcYiPGmJ3y/LHOHkdazDdVRBZPzH3RZHffA==}
     peerDependencies:
-      react: 19.1.0
+      react: 19.2.7
 
   use-debounce@3.4.3:
     resolution: {integrity: sha512-nxy+opOxDccWfhMl36J5BSCTpvcj89iaQk2OZWLAtBJQj7ISCtx1gh+rFbdjGfMl6vtCZf6gke/kYvrkVfHMoA==}
@@ -44430,7 +44430,7 @@ packages:
   use-isomorphic-layout-effect@1.2.1:
     resolution: {integrity: sha512-tpZZ+EX0gaghDAiFR37hj5MgY6ZN55kLiPkJsKxBMZ6GZdOSPJXiOzPM984oPYZ5AnehYx5WQp1+ME8I/P/pRA==}
     peerDependencies:
-      '@types/react': '*'
+      '@types/react': ^19.0.0
       react: 19.2.7
     peerDependenciesMeta:
       '@types/react':
@@ -44440,8 +44440,8 @@ packages:
     resolution: {integrity: sha512-EL9lp11+YYLCyeUclB5y74oO2iR85T9KcMOak2W7V0kLbNFivofEedmjsxY12td4R6xardskxVTzyR7JUWP6Zw==}
     deprecated: 'This package was renamed to `use-optional-state`, please use the new package instead: https://www.npmjs.com/package/use-optional-state'
     peerDependencies:
-      react: 19.1.0
-      react-dom: 19.1.0
+      react: 19.2.7
+      react-dom: 19.2.7
 
   use-sync-external-store@1.6.0:
     resolution: {integrity: sha512-Pp6GSwGP/NrPIrxVFAIkOQeyw8lFenOHijQWkUTrDvrF4ALqylP2C/KCkeS9dpUM3KvYRQhna5vt7IL95+ZQ9w==}
@@ -49686,64 +49686,64 @@ snapshots:
       bole: 5.0.29
       split2: 4.2.0
 
-  '@pnpm/napi.android-arm64@12.23.0':
+  '@pnpm/napi.android-arm64@12.25.1':
     optional: true
 
-  '@pnpm/napi.android-x64@12.23.0':
+  '@pnpm/napi.android-x64@12.25.1':
     optional: true
 
-  '@pnpm/napi.darwin-arm64@12.23.0':
+  '@pnpm/napi.darwin-arm64@12.25.1':
     optional: true
 
-  '@pnpm/napi.darwin-x64@12.23.0':
+  '@pnpm/napi.darwin-x64@12.25.1':
     optional: true
 
-  '@pnpm/napi.freebsd-x64@12.23.0':
+  '@pnpm/napi.freebsd-x64@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-arm64-musl@12.23.0':
+  '@pnpm/napi.linux-arm64-musl@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-arm64@12.23.0':
+  '@pnpm/napi.linux-arm64@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-ppc64@12.23.0':
+  '@pnpm/napi.linux-ppc64@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-riscv64@12.23.0':
+  '@pnpm/napi.linux-riscv64@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-s390x@12.23.0':
+  '@pnpm/napi.linux-s390x@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-x64-musl@12.23.0':
+  '@pnpm/napi.linux-x64-musl@12.25.1':
     optional: true
 
-  '@pnpm/napi.linux-x64@12.23.0':
+  '@pnpm/napi.linux-x64@12.25.1':
     optional: true
 
-  '@pnpm/napi.win32-arm64@12.23.0':
+  '@pnpm/napi.win32-arm64@12.25.1':
     optional: true
 
-  '@pnpm/napi.win32-x64@12.23.0':
+  '@pnpm/napi.win32-x64@12.25.1':
     optional: true
 
-  '@pnpm/napi@12.23.0':
+  '@pnpm/napi@12.25.1':
     optionalDependencies:
-      '@pnpm/napi.android-arm64': 12.23.0
-      '@pnpm/napi.android-x64': 12.23.0
-      '@pnpm/napi.darwin-arm64': 12.23.0
-      '@pnpm/napi.darwin-x64': 12.23.0
-      '@pnpm/napi.freebsd-x64': 12.23.0
-      '@pnpm/napi.linux-arm64': 12.23.0
-      '@pnpm/napi.linux-arm64-musl': 12.23.0
-      '@pnpm/napi.linux-ppc64': 12.23.0
-      '@pnpm/napi.linux-riscv64': 12.23.0
-      '@pnpm/napi.linux-s390x': 12.23.0
-      '@pnpm/napi.linux-x64': 12.23.0
-      '@pnpm/napi.linux-x64-musl': 12.23.0
-      '@pnpm/napi.win32-arm64': 12.23.0
-      '@pnpm/napi.win32-x64': 12.23.0
+      '@pnpm/napi.android-arm64': 12.25.1
+      '@pnpm/napi.android-x64': 12.25.1
+      '@pnpm/napi.darwin-arm64': 12.25.1
+      '@pnpm/napi.darwin-x64': 12.25.1
+      '@pnpm/napi.freebsd-x64': 12.25.1
+      '@pnpm/napi.linux-arm64': 12.25.1
+      '@pnpm/napi.linux-arm64-musl': 12.25.1
+      '@pnpm/napi.linux-ppc64': 12.25.1
+      '@pnpm/napi.linux-riscv64': 12.25.1
+      '@pnpm/napi.linux-s390x': 12.25.1
+      '@pnpm/napi.linux-x64': 12.25.1
+      '@pnpm/napi.linux-x64-musl': 12.25.1
+      '@pnpm/napi.win32-arm64': 12.25.1
+      '@pnpm/napi.win32-x64': 12.25.1
 
   '@pnpm/network.agent@0.1.0(supports-color@9.4.0)':
     dependencies:
@@ -61532,7 +61532,7 @@ snapshots:
 
   '@teambit/dependency-resolver@file:scopes/dependencies/dependency-resolver(@teambit/documenter.theme.theme-compositions@4.1.5)(@teambit/mdx.ui.mdx-layout@1.0.14)(chai@4.3.0)(domexception@4.0.0)(graphql@15.8.0)(react@18.3.1)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/network.ca-file': 3.0.3
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
@@ -61594,7 +61594,7 @@ snapshots:
 
   '@teambit/dependency-resolver@file:scopes/dependencies/dependency-resolver(@teambit/documenter.theme.theme-compositions@4.1.5)(@teambit/mdx.ui.mdx-layout@1.0.14)(chai@4.3.0)(domexception@4.0.0)(graphql@15.8.0)(react@19.2.7)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/network.ca-file': 3.0.3
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
@@ -61656,7 +61656,7 @@ snapshots:
 
   '@teambit/dependency-resolver@file:scopes/dependencies/dependency-resolver(@teambit/documenter.theme.theme-compositions@4.1.5)(@teambit/mdx.ui.mdx-layout@1.0.14)(chai@5.2.1)(domexception@4.0.0)(graphql@15.8.0)(react@19.2.7)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/network.ca-file': 3.0.3
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
@@ -73483,7 +73483,7 @@ snapshots:
 
   '@teambit/pkg@file:scopes/pkg/pkg(chai@4.3.0)(graphql@15.8.0)(react@18.3.1)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@teambit/bit-error': 0.0.404
       '@teambit/component-id': 1.2.5
       '@teambit/component-issues': file:components/component-issues
@@ -73526,7 +73526,7 @@ snapshots:
 
   '@teambit/pkg@file:scopes/pkg/pkg(chai@4.3.0)(graphql@15.8.0)(react@19.2.7)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@teambit/bit-error': 0.0.404
       '@teambit/component-id': 1.2.5
       '@teambit/component-issues': file:components/component-issues
@@ -73569,7 +73569,7 @@ snapshots:
 
   '@teambit/pkg@file:scopes/pkg/pkg(chai@5.2.1)(graphql@15.8.0)(react@19.2.7)(supports-color@9.4.0)':
     dependencies:
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@teambit/bit-error': 0.0.404
       '@teambit/component-id': 1.2.5
       '@teambit/component-issues': file:components/component-issues
@@ -73615,7 +73615,7 @@ snapshots:
       '@pnpm/config.parse-overrides': 1100.1.2
       '@pnpm/deps.path': 1100.1.0
       '@pnpm/lockfile.types': 1100.0.19
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/plugin-trusted-deps': 0.2.2
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
@@ -73654,7 +73654,7 @@ snapshots:
       '@pnpm/config.parse-overrides': 1100.1.2
       '@pnpm/deps.path': 1100.1.0
       '@pnpm/lockfile.types': 1100.0.19
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/plugin-trusted-deps': 0.2.2
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
@@ -73693,7 +73693,7 @@ snapshots:
       '@pnpm/config.parse-overrides': 1100.1.2
       '@pnpm/deps.path': 1100.1.0
       '@pnpm/lockfile.types': 1100.0.19
-      '@pnpm/napi': 12.23.0
+      '@pnpm/napi': 12.25.1
       '@pnpm/plugin-trusted-deps': 0.2.2
       '@pnpm/types': 1101.9.0
       '@teambit/bit-error': 0.0.404
