@@ -6,7 +6,7 @@ export type TagProps = {
 };
 
 /**
- * `Tag` provides a sematic reference to a specific state `Snap` in the working tree.
+ * `Tag` provides a semantic reference to a specific state `Snap` in the working tree.
  */
 export class Tag {
   constructor(
@@ -16,7 +16,7 @@ export class Tag {
     readonly hash: string,
 
     /**
-     * sematic version of the snap.
+     * semantic version of the snap.
      */
     readonly version: SemVer
   ) {}

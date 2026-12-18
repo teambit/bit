@@ -225,7 +225,7 @@ export class DependencyResolverMain {
 
   /**
    * Save list of envs that doesn't contains env.jsonc file
-   * this is used to show warning / instuctions to the user
+   * this is used to show warning / instructions to the user
    */
   public envsWithoutManifest = new Set<string>();
 
@@ -1468,7 +1468,7 @@ export class DependencyResolverMain {
    * This function registered to the onLoadRequireableExtensionSlot of the aspect-loader
    * Update the aspect / manifest deps versions in the runtimes (recursively)
    * This function mutate the manifest directly as otherwise it becomes very complicated
-   * TODO: think if this funciton should be here as it about dependencies, or on the aspect loader
+   * TODO: think if this function should be here as it about dependencies, or on the aspect loader
    * (as it's aware of the internal structure of aspects)
    * Maybe only register the dep resolution part to the aspect loader
    * at the moment it here for simplify the process

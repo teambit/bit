@@ -57,7 +57,7 @@ export class Dependencies {
   }
 
   /**
-   * Get dependencies needed for development environnement such as runtime, dev and peer
+   * Get dependencies needed for development environment such as runtime, dev and peer
    *
    * @returns {DependencyList}
    * @memberof Dependencies
@@ -67,7 +67,7 @@ export class Dependencies {
   }
 
   /**
-   * Get dependencies needed for runtime environnement such as runtime and peer
+   * Get dependencies needed for runtime environment such as runtime and peer
    *
    * @returns {DependencyList}
    * @memberof Dependencies
