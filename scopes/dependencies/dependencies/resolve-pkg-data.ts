@@ -64,9 +64,9 @@ function enrichDataFromDependent(packageData: ResolvedPackageData, dependentDir:
 
   const packageName = resolvePackageNameByPath(packageRelativePath);
   const packageVersion =
-    dependentPackageJson.dependencies?.packageName ||
-    dependentPackageJson.devDependencies?.packageName ||
-    dependentPackageJson.peerDependencies?.packageName;
+    dependentPackageJson.dependencies?.[packageName] ||
+    dependentPackageJson.devDependencies?.[packageName] ||
+    dependentPackageJson.peerDependencies?.[packageName];
   if (packageVersion) {
     packageData.dependentPackageJsonPath = packageJsonInfo.path;
     packageData.name = packageName;
