@@ -331,29 +331,30 @@ async function throwForMissingLocalDependencies(
     { concurrency }
   );
 
-  // one load per component, whatever the number of its versions in the dependencies.
+  // one load per component, whatever the number of its versions in the dependencies. loaded without a version: with
+  // one, `sources.get` also loads and parses the Version object, while only its existence is needed (checked below).
   const modelComponents = new Map<string, Promise<ModelComponent | undefined>>();
   const getModelComponent = (depId: ComponentID): Promise<ModelComponent | undefined> => {
     const key = depId.toStringWithoutVersion();
     const cached = modelComponents.get(key);
     if (cached) return cached;
-    const loading = scope
-      .getModelComponentIfExist(depId)
-      .then((existing) => existing || components.find((c) => c.toComponentId().isEqualWithoutVersion(depId)));
+    const loading = scope.getModelComponentIfExist(depId.changeVersion(undefined));
     modelComponents.set(key, loading);
     return loading;
   };
+  const receivedComponentOf = (depId: ComponentID) =>
+    components.find((c) => c.toComponentId().isEqualWithoutVersion(depId));
 
   await pMapPool(
     [...depsToCheck.values()],
     async ({ depId, originComp }) => {
-      const existingModelComponent = await getModelComponent(depId);
-      if (!existingModelComponent) {
+      const version = depId.version as string;
+      const versionRef =
+        (await getModelComponent(depId))?.getRef(version) || receivedComponentOf(depId)?.getRef(version);
+      if (!versionRef) {
         scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
         throw new ComponentNotFound(depId.toString(), getOriginCompWithVer(originComp).toString());
       }
-      const versionRef = existingModelComponent.getRef(depId.version as string);
-      if (!versionRef) throw new Error(`unable to find Ref/Hash of ${depId.toString()}`);
       const objectExist =
         receivedVersions.has(versionRef.toString()) ||
         scope.objects.getCache(versionRef) ||
