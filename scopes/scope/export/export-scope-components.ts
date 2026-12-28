@@ -2,6 +2,7 @@ import mapSeries from 'p-map-series';
 import { compact, partition, property, sortBy } from 'lodash';
 import type { ComponentID } from '@teambit/component-id';
 import { ComponentIdList } from '@teambit/component-id';
+import { isSnap } from '@teambit/component-version';
 import { logger } from '@teambit/legacy.logger';
 import type { Remotes, Remote } from '@teambit/scope.remotes';
 import { getScopeRemotes } from '@teambit/scope.remotes';
@@ -344,13 +345,28 @@ async function throwForMissingLocalDependencies(
   };
   const receivedComponentOf = (depId: ComponentID) =>
     components.find((c) => c.toComponentId().isEqualWithoutVersion(depId));
+  const receivedComponentIds = new Set(components.map((c) => c.toComponentId().toStringWithoutVersion()));
+  const indexedComponentIds = new Set(
+    scope.objects.scopeIndex.index.components
+      .filter((item) => !item.isSymlink && item.id.scope)
+      .map((item) => `${item.id.scope}/${item.id.name}`)
+  );
+  // a snap's ref is its hash, so the component is needed only to know it exists. the received components and the
+  // in-memory scope index answer that without reading the component object, which is loaded only when both miss.
+  const snapRefOf = async (depId: ComponentID): Promise<Ref | null> => {
+    const id = depId.toStringWithoutVersion();
+    const exists =
+      receivedComponentIds.has(id) || indexedComponentIds.has(id) || Boolean(await getModelComponent(depId));
+    return exists ? Ref.from(depId.version as string) : null;
+  };
 
   await pMapPool(
     [...depsToCheck.values()],
     async ({ depId, originComp }) => {
       const version = depId.version as string;
-      const versionRef =
-        (await getModelComponent(depId))?.getRef(version) || receivedComponentOf(depId)?.getRef(version);
+      const versionRef = isSnap(version)
+        ? await snapRefOf(depId)
+        : (await getModelComponent(depId))?.getRef(version) || receivedComponentOf(depId)?.getRef(version);
       if (!versionRef) {
         scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
         throw new ComponentNotFound(depId.toString(), getOriginCompWithVer(originComp).toString());
