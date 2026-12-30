@@ -2,6 +2,7 @@ import mapSeries from 'p-map-series';
 import { compact, partition, property, sortBy } from 'lodash';
 import type { ComponentID } from '@teambit/component-id';
 import { ComponentIdList } from '@teambit/component-id';
+import { isSnap } from '@teambit/component-version';
 import { logger } from '@teambit/legacy.logger';
 import type { Remotes, Remote } from '@teambit/scope.remotes';
 import { getScopeRemotes } from '@teambit/scope.remotes';
@@ -293,46 +294,93 @@ async function throwForMissingLocalDependencies(
   const compsWithHeads = lanes.length
     ? lanes.map((lane) => lane.toBitIds()).flat()
     : components.map((c) => c.toComponentIdWithHead());
+  const headsByHash = new Map<string, ComponentID>();
+  compsWithHeads.forEach((id) => {
+    if (id.version && !headsByHash.has(id.version)) headsByHash.set(id.version, id);
+  });
+  const receivedVersions = new Set(versions.map((v) => v.hash().toString()));
+  const concurrency = concurrentComponentsLimit();
 
-  await Promise.all(
-    versions.map(async (version) => {
-      const originComp = compsWithHeads.find((id) => version.hash().toString() === id.version);
+  const getOriginCompWithVer = (originComp: ComponentID) => {
+    const compObj = components.find((c) => c.toComponentId().isEqualWithoutVersion(originComp));
+    if (!compObj) return originComp;
+    const tag = compObj.getTagOfRefIfExists(Ref.from(originComp.version as string));
+    if (tag) return originComp.changeVersion(tag);
+    return originComp;
+  };
+
+  // the local dependencies of all exported heads, each once. heads of the same scope share most of their local
+  // dependencies, so checking them per head repeated the same model-component loads and file checks for every head
+  // (on a scope whose components depend on many of its own components, ~6s for a 23-components lane export).
+  const depsToCheck = new Map<string, { depId: ComponentID; originComp: ComponentID }>();
+  await pMapPool(
+    versions,
+    async (version) => {
+      const originComp = headsByHash.get(version.hash().toString());
       if (!originComp) {
         // coz if an older version has a missing dep, then, it's fine. (it can easily happen when exporting lane, which
         // all old versions are exported)
         return;
       }
-      const getOriginCompWithVer = () => {
-        const compObj = components.find((c) => c.toComponentId().isEqualWithoutVersion(originComp));
-        if (!compObj) return originComp;
-        const tag = compObj.getTagOfRefIfExists(Ref.from(originComp.version as string));
-        if (tag) return originComp.changeVersion(tag);
-        return originComp;
-      };
       const depsIds = await version.loadFlattenedDependencies(objectsLoader);
-      await Promise.all(
-        depsIds.map(async (depId) => {
-          if (depId.scope !== scope.name) return;
-          const existingModelComponent =
-            (await scope.getModelComponentIfExist(depId)) ||
-            components.find((c) => c.toComponentId().isEqualWithoutVersion(depId));
-          if (!existingModelComponent) {
-            scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
-            throw new ComponentNotFound(depId.toString(), getOriginCompWithVer().toString());
-          }
-          const versionRef = existingModelComponent.getRef(depId.version as string);
-          if (!versionRef) throw new Error(`unable to find Ref/Hash of ${depId.toString()}`);
-          const objectExist =
-            scope.objects.getCache(versionRef) ||
-            (await scope.objects.has(versionRef)) ||
-            versions.find((v) => v.hash().isEqual(versionRef));
-          if (!objectExist) {
-            scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
-            throw new ComponentNotFound(depId.toString(), getOriginCompWithVer().toString());
-          }
-        })
-      );
-    })
+      depsIds.forEach((depId) => {
+        if (depId.scope !== scope.name) return;
+        const key = depId.toString();
+        if (!depsToCheck.has(key)) depsToCheck.set(key, { depId, originComp });
+      });
+    },
+    { concurrency }
+  );
+
+  // one load per component, whatever the number of its versions in the dependencies. loaded without a version: with
+  // one, `sources.get` also loads and parses the Version object, while only its existence is needed (checked below).
+  const modelComponents = new Map<string, Promise<ModelComponent | undefined>>();
+  const getModelComponent = (depId: ComponentID): Promise<ModelComponent | undefined> => {
+    const key = depId.toStringWithoutVersion();
+    const cached = modelComponents.get(key);
+    if (cached) return cached;
+    const loading = scope.getModelComponentIfExist(depId.changeVersion(undefined));
+    modelComponents.set(key, loading);
+    return loading;
+  };
+  const receivedComponentOf = (depId: ComponentID) =>
+    components.find((c) => c.toComponentId().isEqualWithoutVersion(depId));
+  const receivedComponentIds = new Set(components.map((c) => c.toComponentId().toStringWithoutVersion()));
+  const indexedComponentIds = new Set(
+    scope.objects.scopeIndex.index.components
+      .filter((item) => !item.isSymlink && item.id.scope)
+      .map((item) => `${item.id.scope}/${item.id.name}`)
+  );
+  // a snap's ref is its hash, so the component is needed only to know it exists. the received components and the
+  // in-memory scope index answer that without reading the component object, which is loaded only when both miss.
+  const snapRefOf = async (depId: ComponentID): Promise<Ref | null> => {
+    const id = depId.toStringWithoutVersion();
+    const exists =
+      receivedComponentIds.has(id) || indexedComponentIds.has(id) || Boolean(await getModelComponent(depId));
+    return exists ? Ref.from(depId.version as string) : null;
+  };
+
+  await pMapPool(
+    [...depsToCheck.values()],
+    async ({ depId, originComp }) => {
+      const version = depId.version as string;
+      const versionRef = isSnap(version)
+        ? await snapRefOf(depId)
+        : (await getModelComponent(depId))?.getRef(version) || receivedComponentOf(depId)?.getRef(version);
+      if (!versionRef) {
+        scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
+        throw new ComponentNotFound(depId.toString(), getOriginCompWithVer(originComp).toString());
+      }
+      const objectExist =
+        receivedVersions.has(versionRef.toString()) ||
+        scope.objects.getCache(versionRef) ||
+        (await scope.objects.has(versionRef));
+      if (!objectExist) {
+        scope.objects.clearObjectsFromCache(); // just in case this error is caught. we don't want to persist anything by mistake.
+        throw new ComponentNotFound(depId.toString(), getOriginCompWithVer(originComp).toString());
+      }
+    },
+    { concurrency }
   );
 }
 
