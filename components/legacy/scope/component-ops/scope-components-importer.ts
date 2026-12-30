@@ -870,11 +870,21 @@ export class ScopeComponentsImporter {
     await this.importWithoutDeps(flattenedDepsToFetch, { lane, reason: reasonForImport });
     const compDefsOfDeps = await this.sources.getMany(flattenedDepsToFetch);
     const compVersionsOfDeps = this.componentsDefToComponentsVersion(compDefsOfDeps, false, true);
+    // index the deps by id-without-version once. a linear `find` per flattened dependency is
+    // O(components * deps * compVersionsOfDeps) and blocks the event loop for a minute on large scopes.
+    const depsByIdWithoutVersion = new Map<string, Array<{ id: ComponentID; compVersion: ComponentVersion }>>();
+    compVersionsOfDeps.forEach((compVersion) => {
+      const id = compVersion.toComponentId();
+      const key = id.toStringWithoutVersion();
+      const bucket = depsByIdWithoutVersion.get(key);
+      if (bucket) bucket.push({ id, compVersion });
+      else depsByIdWithoutVersion.set(key, [{ id, compVersion }]);
+    });
+    const findDep = (dep: ComponentID) =>
+      depsByIdWithoutVersion.get(dep.toStringWithoutVersion())?.find(({ id }) => id.isEqual(dep))?.compVersion;
 
     const versionDeps = componentsWithVersion.map(({ componentVersion, versionObj }) => {
-      const dependencies = versionObj
-        .getLoadedFlattenedDependencies()
-        .map((dep) => compVersionsOfDeps.find((c) => c.toComponentId().isEqual(dep)));
+      const dependencies = versionObj.getLoadedFlattenedDependencies().map(findDep);
       return new VersionDependencies(componentVersion, compact(dependencies), versionObj);
     });
     return versionDeps;
